@@ -11,7 +11,7 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .top{display:flex;justify-content:space-between;align-items:center;padding:1rem 4vw;border-bottom:3px solid var(--ink)}
 .brand{font-size:2.2rem;text-decoration:none}
-nav{display:flex;gap:1.5rem}nav a{text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
+.top{flex-wrap:wrap;gap:.5rem 1.5rem}nav{display:flex;gap:1.5rem}nav a{text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);border-bottom:3px solid var(--ink)}
 .hero-type{padding:4vw;display:flex;flex-direction:column;justify-content:space-between;gap:2rem}
 h1{font-size:clamp(4rem,13vw,15rem);line-height:.83}
