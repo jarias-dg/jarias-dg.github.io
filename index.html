@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan | Design portfolio</title>
+<meta name="description" content="Design, branding, photography and student projects by Juan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#">Juan</a>
+  <nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-type">
+    <h1>Design<br>that<br>teaches</h1>
+    <p>I'm Juan, a graphic designer and IT teacher from Bogotá, based in Qatar.</p>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 600 600">
+      <rect width="600" height="600" fill="#f4622f"/>
+      <path d="M0 430 600 250v120L0 550Z" fill="#6dbb9b"/>
+      <g fill="none" stroke="#14353b" stroke-width="1.2" opacity=".55">
+        <path d="M40 90h220M40 90v160M40 250h90M400 40v200M400 40h160M470 420h90v130M70 500l150-60 60 110z"/>
+        <circle cx="140" cy="170" r="70"/><circle cx="140" cy="170" r="42"/><path d="M50 170h180M140 80v180"/>
+      </g>
+      <circle cx="330" cy="290" r="190" fill="#efe5cf"/>
+      <circle cx="330" cy="290" r="140" fill="#14353b"/>
+      <circle cx="330" cy="290" r="96" fill="#6dbb9b"/>
+      <circle cx="330" cy="290" r="54" fill="#efe5cf"/>
+      <circle cx="330" cy="290" r="22" fill="#f4622f"/>
+      <g fill="#14353b"><circle cx="50" cy="560" r="11"/><circle cx="82" cy="560" r="11"/><circle cx="114" cy="560" r="11"/></g>
+    </svg>
+    <img id="portrait" src="images/portrait.png" alt="" onerror="this.remove()">
+  </div>
+</section>
+
+<section id="work">
+  <div class="head">
+    <h2>Selected work</h2>
+    <div class="filters" role="group" aria-label="Filter projects"></div>
+  </div>
+  <div class="grid"></div>
+</section>
+
+<section id="about" class="about">
+  <h2>About</h2>
+  <div>
+    <p>I teach web development, media and design, and I design my own work in branding, print and photography.</p>
+    <p class="edit">Add two or three sentences here: why this master's, and what you want to explore in it.</p>
+    <p>Spanish, English and Portuguese.</p>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <h2>Let's talk</h2>
+  <p><a href="mailto:your.email@example.com">your.email@example.com</a></p>
+</footer>
+
+<dialog id="project" aria-labelledby="p-title">
+  <button class="close">Close</button>
+  <div class="p-art"></div>
+  <div class="p-body">
+    <h3 id="p-title"></h3>
+    <dl></dl>
+  </div>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
