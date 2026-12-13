@@ -39,7 +39,7 @@ h2{font-size:clamp(3.5rem,8vw,7rem)}
 footer{background:var(--orange);padding:5rem 4vw;font-size:1.4rem}
 dialog{margin:auto;width:min(900px,94vw);max-height:90vh;border:3px solid var(--ink);background:var(--cream);color:var(--ink);padding:1.25rem}
 dialog::backdrop{background:rgba(20,53,59,.85)}
-.close{float:right;margin-bottom:1rem}
+.close{float:right;margin-bottom:1rem;position:sticky;top:0;z-index:2}
 .p-art{clear:both}.p-art img,.p-art svg{display:block;width:100%;max-height:65vh;object-fit:contain}
 .p-body h3{font-size:3.5rem;margin:1.2rem 0}
 dt{font-weight:600}dd{margin-bottom:.9rem;max-width:65ch}
@@ -53,3 +53,12 @@ dt{font-weight:600}dd{margin-bottom:.9rem;max-width:65ch}
 .filters button:active{transform:scale(1.04)}
 .hero-art{min-height:560px}
 @media(max-width:800px){.hero-art{min-height:0}}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
+.gallery figure{min-width:0}
+.gallery figure:first-child{grid-column:1/-1}
+.p-art .gallery img{max-height:none;height:auto;background:#fff;padding:.5rem}
+.p-art .gallery figure:first-child img{max-height:80vh}
+figcaption{font-size:.85rem;margin-top:.25rem}
+@media(max-width:600px){.gallery{grid-template-columns:minmax(0,1fr)}}
+.about{align-items:start}
+.gallery iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}
