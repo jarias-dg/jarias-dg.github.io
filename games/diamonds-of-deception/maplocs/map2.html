@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta name="robots" content="noindex">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Map</title>
+        <link rel="stylesheet" href="../thegame.css" type="text/css" >
+        <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Jacquarda+Bastarda+9&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="../assets/pixel_art_small.png">
+    </head>
+    <body class="depart-page">
+        <main class="depart-page-container">
+            <div class="nav-wrapper">
+                <nav class="top-nav">
+                    <ul>
+                        <li><a id="game-link" href="#">Game</a></li>
+                        <li><a href="dossiers2.html" class="active">Dossier</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="title-map">
+                <h1>Which country would you like to travel to?</h1>
+            </div>
+            <div class="map">
+                <img id="map-image" src="map2locs/map2.png" usemap="#image-map">
+                <map id="image-map" name="image-map">
+                    <area target="_self" alt="Ethiopia" title="Ethiopia" href="map2locs/ethiopia.html" coords="139,373,14" shape="circle" onclick="advanceDay()">
+                    <area target="_self" alt="India" title="India" href="map2locs/india.html" coords="511,294,15" shape="circle" onclick="advanceDay()">
+                    <area target="_self" alt="Qing Dynasty" title="Qing Dynasty" href="map2locs/Qingdynasty.html" coords="847,97,13" shape="circle" onclick="advanceDay()">
+                    <area target="_self" alt="Vietnam" title="Vietnam" href="map2locs/vietnam.html" coords="775,351,15" shape="circle" onclick="advanceDay()">
+                    <area target="_self" alt="Dutch-East Indie" title="Dutch-East Indie" href="map2locs/dutcheast.html" coords="801,533,14" shape="circle" onclick="advanceDay()">
+                </map>
+            </div>
+        </main>
+        <script>
+            function resizeMap() {
+            const img = document.getElementById("map-image");
+            const map = document.getElementById("image-map");
+            const areas = map.getElementsByTagName("area");
+
+            // get the og natural image size
+            const naturalWidth = img.naturalWidth;
+            const naturalHeight = img.naturalHeight;
+
+            // then get displayed size
+            const displayedWidth = img.clientWidth;
+            const displayedHeight = img.clientHeight;
+
+            const xRatio = displayedWidth / naturalWidth;
+            const yRatio = displayedHeight / naturalHeight;
+
+            for (let i = 0; i < areas.length; i++) {
+                const coords = areas[i].getAttribute("coords").split(",");
+                const shape = areas[i].getAttribute("shape");
+
+                if (shape === "circle") {
+                let x = Math.round(coords[0] * xRatio);
+                let y = Math.round(coords[1] * yRatio);
+                let r = Math.round(coords[2] * ((xRatio + yRatio) / 2));
+                areas[i].setAttribute("coords", [x, y, r].join(","));
+                } else {
+                // for rect or poly shapes incase ykyk
+                for (let j = 0; j < coords.length; j += 2) {
+                    coords[j] = Math.round(coords[j] * xRatio);
+                    coords[j+1] = Math.round(coords[j+1] * yRatio);
+                }
+                areas[i].setAttribute("coords", coords.join(","));
+                }
+            }
+            }
+
+            // thisll help run once image loads
+            window.addEventListener("load", resizeMap);
+            // then this would run again if window resizes
+            window.addEventListener("resize", resizeMap);
+
+            window.addEventListener("load", () => {
+                const lastPage = sessionStorage.getItem("lastCountryPage");
+                const gameLink = document.getElementById("game-link");
+
+                if (lastPage) {
+                gameLink.setAttribute("href", lastPage);
+                } else {
+                // fallback if no country visited yet
+                gameLink.setAttribute("href", "../main_screen.html");
+                }
+            });
+        </script>
+    </body>
+</html>

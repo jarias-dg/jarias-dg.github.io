@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta name="robots" content="noindex">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../../thegame.css" type="text/css">
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Jacquard+24&family=Jacquarda+Bastarda+9&family=Jersey+10&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="../../assets/pixel_art_small.png">
+        <title>Clue Hunt</title>
+    </head>
+    <body class="witness-page">
+        <div id="clue-popup" class="popup-overlay" style="display:none;">
+            <div class="popup-box">
+                <p id="clue-text"></p>
+                <button id="close-clue">Close</button>
+            </div>
+        </div>
+
+        <main class="witness-page-container">
+            <div class="nav-wrapper">
+            <nav class="top-nav">
+                <ul>
+                    <li><a href="mongolia.html">Game</a></li>
+                    <li><a href="../dossiers2.html" class="active">Dossier</a></li>
+                </ul>
+            </nav>
+            </div>
+            <div class="witness-title">
+                <h1>
+                    The truth hides in many corners… select the place to unveil it. 
+                </h1>
+            </div>
+            <div class="harbour">
+                <button>
+                    <img src="../../assets/harbour.jpeg">
+                </button>
+                <p>The Harbour</p>
+            </div>
+            <div class="living-complex">
+                <button>
+                    <img src="../../assets/living-complex.jpeg">
+                </button>
+                <p>The Living-complex</p>
+            </div>
+            <div class="market">
+                <button>
+                    <img src="../../assets/market.jpeg">
+                </button>
+                <p>The Market</p>
+            </div>
+        </main>
+        <script src="../../clues.js"></script>
+        <script>
+            const country = "mongolia"; // set per page
+
+            function showClue(location) {
+                const locationClues = cluesData[country][location];
+                const randomIndex = Math.floor(Math.random() * locationClues.length);
+                const clue = locationClues[randomIndex];
+
+                document.getElementById("clue-text").textContent = clue.text;
+                document.getElementById("clue-popup").style.display = "flex";
+            }
+
+            document.querySelector(".harbour button").addEventListener("click", () => showClue("harbour"));
+            document.querySelector(".living-complex button").addEventListener("click", () => showClue("livingComplex"));
+            document.querySelector(".market button").addEventListener("click", () => showClue("market"));
+
+            document.getElementById("close-clue").addEventListener("click", () => {
+                document.getElementById("clue-popup").style.display = "none";
+            });
+        </script>
+    </body>
+</html>

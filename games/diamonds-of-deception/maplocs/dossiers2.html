@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta name="robots" content="noindex">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../thegame.css" type="text/css">
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Jacquard+24&family=Jacquarda+Bastarda+9&family=Jersey+10&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="../assets/pixel_art_small.png">
+        <title>Dossiers - Diamonds of Deception</title>
+    </head>
+    <body class="main_screen">
+        <main class="maindiv">
+            <div class="nav-wrapper">
+                <nav class="top-nav">
+                    <ul>
+                        <li><a id="game-link" href="#">Game</a></li>
+                        <li><a href="dossiers2.html" class="active">Dossier</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="dossier-container">
+                <h1 class="dossier-title">Dossiers</h1>
+                
+                <div class="dossier-grid">
+                    <div class="dossier-card">
+                        <img src="../assets/elenor.png" alt="Elenor Dubois">
+                        <h2>Elenor Dubois</h2>
+                        <p>A refined Frenchwoman with long black hair and hazel eyes, Elenor prefers walking through the city streets rather than riding. Her love of painting reflects her artistic soul, and cassoulet remains her comfort food. At 5’5, she carries herself with elegance, her French accent adding charm to every word.</p>
+                    </div>
+
+                    <div class="dossier-card">
+                        <img src="../assets/isabelle.png" alt="Isabelle Parfont">
+                        <h2>Isabelle Parfont</h2>
+                        <p>Isabelle, with medium-length blonde hair and striking green eyes, is a quiet strategist who enjoys chess. She prefers walking, finding inspiration in the rhythm of her steps. At 5’2, her petite frame belies a sharp mind. Fish is her favorite meal, and her French accent gives her speech a graceful cadence.</p>
+                    </div>
+
+                    <div class="dossier-card">
+                        <img src="../assets/yvonne.png" alt="Yvonne Baviere">
+                        <h2>Yvonne Baviere</h2>
+                        <p>Yvonne is a British songbird with long brunette hair and warm brown eyes. At 5’0, she is small in stature but carries a commanding voice. She travels by carriage and delights in singing, often accompanied by her favorite dish of stewed pears. Her British accent lends her words a crisp, melodic tone.</p>
+                    </div>
+                    <div class="dossier-card">
+                        <img src="../assets/jeanne.png" alt="Jeanne de Valois">
+                        <h2>Jeanne de Valois</h2>
+                        <p>Jeanne, a noble figure with long blonde hair and hazel eyes, is known for her love of chess. She rides by carriage, her French accent and 5’5 height giving her a dignified presence. Cassoulet is her dish of choice, a reminder of her roots and refined taste.</p>
+                    </div>
+                    <div class="dossier-card">
+                        <img src="../assets/safiere.png" alt="Safiere Aguste">
+                        <h2>Safiere Aguste</h2>
+                        <p>Safiere is a poised Frenchwoman with long blonde hair and piercing blue eyes. At 5’5, she commands attention with her carriage rides and sharp intellect, often displayed in chess matches. Cassoulet is her favorite indulgence, and her accent carries the elegance of her heritage.</p>
+                    </div>
+                    <div class="dossier-card">
+                        <img src="../assets/gabriel.png" alt="Gabriel Martin">
+                        <h2>Gabriel Martin</h2>
+                        <p>Gabriel, a Romanian with medium-length blonde hair and blue eyes, is a charismatic singer. He prefers traveling by carriage and stands at 5’5. Cassoulet is his favorite dish, and his Romanian accent adds a unique rhythm to his voice, making his performances unforgettable.</p>
+                    </div>
+                    <div class="dossier-card">
+                        <img src="../assets/louis.png" alt="Louis Bernard">
+                        <h2>Louis Bernard</h2>
+                        <p>Louis is a Frenchman with long blonde hair and blue eyes, often seen fishing when not riding in his carriage. At 5’5, he has a calm, steady presence. Cassoulet is his favorite food, and his French accent gives his words a warm familiarity.</p>
+                    </div>
+                    <div class="dossier-card">
+                        <img src="../assets/antoine.png" alt="Antoine Moreau">
+                        <h2>Antoine Moreau</h2>
+                        <p>Antoine, a British gentleman with short blonde hair and hazel eyes, is a keen chess player. At 5’7, he stands taller than most of his peers, traveling by carriage with quiet confidence. Cassoulet is his favored dish, and his British accent lends him an air of authority.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <script>
+
+            window.addEventListener("load", () => {
+                const lastPage = sessionStorage.getItem("lastCountryPage");
+                const gameLink = document.getElementById("game-link");
+
+                if (lastPage) {
+                gameLink.setAttribute("href", lastPage);
+                } else {
+                gameLink.setAttribute("href", "../main_screen.html");
+                }
+            });
+
+
+        </script>
+    </body>
+</html>

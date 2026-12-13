@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta name="robots" content="noindex">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="thegame.css" type="text/css">
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Jacquard+24&family=Jacquarda+Bastarda+9&family=Jersey+10&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="../../assets/pixel_art_small.png">
+        <title>Diamonds of Deception</title>
+    </head>
+    <body class="main_screen">
+        <main class="maindiv">
+            <div id="greeting-popup" class="popup-overlay">
+                <div class="popup-box">
+                    <h2 id="greeting-message"></h2>
+                    <button id="continue-btn">Continue</button>
+                </div>
+            </div>
+            <div id="see-popup" class="popup-overlay" style="display:none;">
+                <div class="popup-box">
+                <h2>Locations you may visit from the Workshop:</h2>
+                <ul>
+                    <li>British Canada</li>
+                    <li>France</li>
+                    <li>Italy</li>
+                    <li>Morroco</li>
+                    <li>USA</li>
+                </ul>
+                <button id="closeSeePopup">Close</button>
+                </div>
+            </div>
+
+            <div class="nav-wrapper">
+                <nav class="top-nav">
+                    <ul>
+                        <li><a href="main_screen.html">Game</a></li>
+                        <li><a href="dossiers.html">Dossier</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="game-container">
+                <div class="time" id="time-display"></div>
+                
+                <div class="middle-section">
+                    <div class="image-mission">
+                        <img class="workshop" src="assets/workshop.png">
+                    </div>
+                    <div class="info-screen"><em>This is where you start. A jewelry workshop of luxury which feels both industrial and grand, with stone walls and polished wooden beams providing great structure. The air carries a quiet hum of precision, with the excessive tools and the metallic scent of metals linger through the air. You almost want to stop and admire the precious metals and gemstones. But there's no time for that right now. You were sent here to question the goldsmiths on the whereabouts of the necklace. Turns out they're as clueless as you are.</em></div>
+                </div>
+                
+                <div class="buttons-row">
+                    <div class="loc-page-button">
+                        <button>SEE</button>
+                    </div>
+                    <div class="depart-page-button">
+                        <a id="setSailBtn" href="maplocs/map.html">
+                            <button>SET SAIL</button>
+                        </a>
+                        <!-- <button id="setSailBtn">SET SAIL</button> -->
+                    </div>
+                    <div class="witness-page-button">
+                        <a href="find-witness.html">
+                            <button>WITNESS</button>
+                        </a>
+                    </div>
+                    <div class="crime-page-button">
+                        <a href="crime-page.html">
+                            <button>CRIME</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <script>
+            //TIME COUNT DOWN
+            const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+            let currentDayIndex = 0; // begins on a sunday
+            let currentHour = 10;    // 10 a.m. starts, nice time
+
+            // loading the saved state if available :)
+            function loadTimeState() {
+                let savedHour = sessionStorage.getItem("currentHour");
+                let savedDay = sessionStorage.getItem("currentDayIndex");
+
+                if (savedHour !== null && savedDay !== null) {
+                    currentHour = parseInt(savedHour);
+                    currentDayIndex = parseInt(savedDay);
+                }
+            }
+
+            // THE ACTUAL save state
+            function saveTimeState() {
+                sessionStorage.setItem("currentHour", currentHour);
+                sessionStorage.setItem("currentDayIndex", currentDayIndex);
+            }
+
+            // updating the display!
+            function updateTimeDisplay() {
+                let day = days[currentDayIndex];
+                let suffix = currentHour >= 12 ? "p.m." : "a.m.";
+                let displayHour = currentHour % 12;
+                if (displayHour === 0) {
+                    displayHour = 12;
+                }
+                document.getElementById("time-display").textContent = `${day}, ${displayHour}:00 ${suffix}`;
+            }
+
+            // moving the time an hour forwards
+            function advanceHour() {
+                currentHour++;
+                if (currentHour === 24) {
+                    currentHour = 0;
+                    currentDayIndex = (currentDayIndex + 1) % days.length;
+                }
+                updateTimeDisplay();
+                saveTimeState(); // save after every change!
+            }
+
+            //dis the time functions
+            function advanceHour(hours = 1) {
+                currentHour += hours;
+                while (currentHour >= 24) {
+                    currentHour -= 24;
+                    currentDayIndex = (currentDayIndex + 1) % days.length;
+                }
+                updateTimeDisplay();
+                saveTimeState();
+            }
+
+            function advanceDay() {
+                currentDayIndex = (currentDayIndex + 1) % days.length;
+                currentHour = 10; // reset to 10 a.m. next day
+                updateTimeDisplay();
+                saveTimeState();
+            }
+
+            // button funcs
+            // SEE = +1 hour
+            document.querySelector(".loc-page-button button").addEventListener("click", () => {
+                advanceHour(1);
+            });
+
+            // SET SAIL = +1 day
+            document.querySelector(".depart-page-button button").addEventListener("click", () => {
+                advanceDay();
+            });
+
+            // WITNESS = +2 hours
+            document.querySelector(".witness-page-button button").addEventListener("click", () => {
+                advanceHour(2);
+            });
+
+            // CRIME = +3 hours
+            document.querySelector(".crime-page-button button").addEventListener("click", () => {
+                advanceHour(3);
+            });
+
+            // initialize the stuff wtv
+            loadTimeState();   // load saved values first IS KEY
+            updateTimeDisplay();
+
+            // GREETINGS!
+            const popup = document.getElementById("greeting-popup");
+            const greetingMessage = document.getElementById("greeting-message");
+            const continueBtn = document.getElementById("continue-btn");
+
+            // load the saved name from sessionStorage
+            const playerName = sessionStorage.getItem("playerName");
+
+            // check if greeting has already been shown
+            const greetingShown = sessionStorage.getItem("greetingShown");
+
+            if (playerName && !greetingShown) {
+                greetingMessage.textContent = `Welcome back, Detective ${playerName}!`;
+                popup.style.display = "flex"; // shows the actual popup
+                // mark it as shown so it won't appear again
+                sessionStorage.setItem("greetingShown", "true");
+            } else {
+                popup.style.display = "none"; // hide if already shown or no name
+            }
+
+            // hide popup when continue is clicked
+            continueBtn.addEventListener("click", () => {
+                popup.style.display = "none";
+            });
+
+            //see pop up
+            document.querySelector(".loc-page-button button").addEventListener("click", () => {
+                advanceHour(1);
+                document.getElementById("see-popup").style.display = "flex";
+            });
+            document.getElementById("closeSeePopup").addEventListener("click", () => {
+                document.getElementById("see-popup").style.display = "none";
+            });
+
+        </script>
+    </body>
+</html>

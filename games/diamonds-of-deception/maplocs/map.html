@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta name="robots" content="noindex">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../thegame.css" type="text/css" >
+        <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Jacquarda+Bastarda+9&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="../assets/pixel_art_small.png">
+        <title>Setting Sail</title>
+    </head>
+    <body class="depart-page">
+        <main class="depart-page-container">
+            <div class="nav-wrapper">
+                <nav class="top-nav">
+                    <ul>
+                        <li><a href="../main_screen.html">Game</a></li>
+                        <li><a href="dossiers2.html" class="active">Dossier</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="title-map">
+                <h1>Every mystery leaves a trace… which path will you set sail on?</h1>
+            </div>
+            <div class="map">
+                <img src="map1locs/map1.png" usemap="#image-map" id="map-image">
+                <map name="image-map" id="image-map">
+                    <area target="_self" alt="british-canada" title="british-canada" href="map1locs/britcan.html" coords="329,458,23" shape="circle">
+                    <area target="_self" alt="usa" title="usa" href="map1locs/usa.html" coords="302,541,18" shape="circle" >
+                    <area target="_self" alt="france" title="france" href="map1locs/france.html" coords="878,467,21" shape="circle">
+                    <area target="_self" alt="italy" title="italy" href="map1locs/italy.html" coords="964,515,16" shape="circle">
+                    <area target="_self" alt="morroco" title="morroco" href="map1locs/morroco.html" coords="825,624,17" shape="circle">
+                </map>
+            </div>
+        </main>
+        <script>
+            function resizeMap() {
+            const img = document.getElementById("map-image");
+            const map = document.getElementById("image-map");
+            const areas = map.getElementsByTagName("area");
+
+            // get the og natural image size
+            const naturalWidth = img.naturalWidth;
+            const naturalHeight = img.naturalHeight;
+
+            // then get displayed size
+            const displayedWidth = img.clientWidth;
+            const displayedHeight = img.clientHeight;
+
+            const xRatio = displayedWidth / naturalWidth;
+            const yRatio = displayedHeight / naturalHeight;
+
+            for (let i = 0; i < areas.length; i++) {
+                const coords = areas[i].getAttribute("coords").split(",");
+                const shape = areas[i].getAttribute("shape");
+
+                if (shape === "circle") {
+                let x = Math.round(coords[0] * xRatio);
+                let y = Math.round(coords[1] * yRatio);
+                let r = Math.round(coords[2] * ((xRatio + yRatio) / 2));
+                areas[i].setAttribute("coords", [x, y, r].join(","));
+                } 
+                else {
+                //for rect or poly shapes incase ykyk
+                for (let j = 0; j < coords.length; j += 2) {
+                    coords[j] = Math.round(coords[j] * xRatio);
+                    coords[j+1] = Math.round(coords[j+1] * yRatio);
+                }
+                areas[i].setAttribute("coords", coords.join(","));
+                }
+            }
+            }
+
+            // thisll help run once image loads
+            window.addEventListener("load", resizeMap);
+            // then this would run again if window resizes
+            window.addEventListener("resize", resizeMap);
+            
+        </script>
+    </body>
+</html>

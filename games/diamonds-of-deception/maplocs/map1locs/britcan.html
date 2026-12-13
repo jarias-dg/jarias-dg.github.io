@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../thegame.css" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant&family=Jacquard+24&family=Jacquarda+Bastarda+9&family=Jersey+10&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="../../assets/pixel_art_small.png">
+    <title>Diamonds of Deception</title>
+    </head>
+    <body class="main_screen">
+
+    <!-- SEE popup -->
+    <div id="see-popup" class="popup-overlay" style="display:none;">
+        <div class="popup-box">
+            <h2>Locations you may visit:</h2>
+                <ul>
+                    <li>Dutch-East Indie</li>
+                    <li>Ethiopia</li>
+                    <li>India</li>
+                    <li>Qing Dynasty</li>
+                    <li>Vietnam</li>
+                </ul>
+            <button id="closeSeePopup">Close</button>
+        </div>
+    </div>
+
+    <main class="maindiv">
+        <div class="nav-wrapper">
+        <nav class="top-nav">
+            <ul>
+            <li><a id="game-link" href="#">Game</a></li>
+            <li><a href="../dossiers2.html">Dossier</a></li>
+            </ul>
+        </nav>
+        </div>
+
+        <div class="game-container">
+        <div class="time" id="time-display"></div>
+
+        <div class="middle-section">
+            <div class="image-mission">
+            <img class="workshop" src="../../assets/britcan.jpeg">
+            </div>
+            <div class="info-screen">
+                <em>You’ve arrived in British Canada, a quiet lakeside post with a few wooden buildings, a British flag, and a single ship resting on calm water. A canoe sits pulled onto the rocky shore, and smoke rises gently from chimneys across the lake. Snowy mountains surround the settlement, making it feel isolated and early‑colonial.</em>
+            </div>
+        </div>
+
+        <div class="buttons-row">
+            <div class="loc-page-button">
+            <button id="seeBtn">SEE</button>
+            </div>
+            <div class="depart-page-button">
+            <button id="setSailBtn">SET SAIL</button>
+            </div>
+            <div class="witness-page-button">
+            <button id="witnessBtn">WITNESS</button>
+            </div>
+            <div class="crime-page-button">
+            <button id="crimeBtn">CRIME</button>
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <script>
+        const days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+        let currentDayIndex = parseInt(sessionStorage.getItem("currentDayIndex")) || 0;
+        let currentHour = parseInt(sessionStorage.getItem("currentHour")) || 10;
+        let totalDaysPassed = parseInt(sessionStorage.getItem("totalDaysPassed")) || 0;
+
+        function saveTimeState() {
+        sessionStorage.setItem("currentHour", currentHour);
+        sessionStorage.setItem("currentDayIndex", currentDayIndex);
+        sessionStorage.setItem("totalDaysPassed", totalDaysPassed);
+        }
+
+        function updateTimeDisplay() {
+        let day = days[currentDayIndex];
+        let suffix = currentHour >= 12 ? "p.m." : "a.m.";
+        let displayHour = currentHour % 12;
+        if (displayHour === 0) displayHour = 12;
+        document.getElementById("time-display").textContent = `${day}, ${displayHour}:00 ${suffix}`;
+        }
+
+        function advanceHour(amount=1) {
+        currentHour += amount;
+        while (currentHour >= 24) {
+            currentHour -= 24;
+            currentDayIndex = (currentDayIndex + 1) % days.length;
+            totalDaysPassed++;
+            if (totalDaysPassed >= 10) {
+            window.location.href = "../../lose.html";
+            return;
+            }
+        }
+        updateTimeDisplay();
+        saveTimeState();
+        }
+
+        function advanceDay() {
+        currentDayIndex = (currentDayIndex + 1) % days.length;
+        currentHour = 10;
+        totalDaysPassed++;
+        if (totalDaysPassed >= 10) {
+            window.location.href = "../../lose.html";
+            return;
+        }
+        updateTimeDisplay();
+        saveTimeState();
+        }
+
+        // Initialize
+        updateTimeDisplay();
+
+        // SEE button → popup
+        document.getElementById("seeBtn").addEventListener("click", () => {
+        advanceHour(1);
+        document.getElementById("see-popup").style.display = "flex";
+        });
+        document.getElementById("closeSeePopup").addEventListener("click", () => {
+        document.getElementById("see-popup").style.display = "none";
+        });
+
+        // WITNESS button
+        document.getElementById("witnessBtn").addEventListener("click", () => {
+        advanceHour(2);
+        sessionStorage.setItem("witnessVisited", "true");
+        window.location.href = "witnesspg1.html";
+        });
+
+        // CRIME button
+        document.getElementById("crimeBtn").addEventListener("click", () => {
+        advanceHour(1);
+        window.location.href = "../crime-page2.html";
+        });
+
+        // SET SAIL button
+        document.getElementById("setSailBtn").addEventListener("click", () => {
+        const witnessVisited = sessionStorage.getItem("witnessVisited");
+        if (!witnessVisited) {
+            alert("You must visit the witness page before travelling!");
+            return;
+        }
+        advanceDay();
+        window.location.href = "../map2.html";
+        });
+
+        // Save last visited location
+        sessionStorage.setItem("lastCountryPage", "map1locs/britcan.html");
+
+        // Update Game button in nav to point back to last visited country
+        const lastPage = sessionStorage.getItem("lastCountryPage");
+        const gameLink = document.getElementById("game-link");
+        if (lastPage) {
+        gameLink.setAttribute("href", "../" + lastPage);
+        } else {
+        gameLink.setAttribute("href", "../../main_screen.html");
+        }
+    </script>
+    </body>
+</html>

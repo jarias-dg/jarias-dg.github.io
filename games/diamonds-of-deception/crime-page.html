@@ -1,0 +1,212 @@
+crime page:
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta name="robots" content="noindex">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="thegame.css" type="text/css">
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Jacquard+24&family=Jacquarda+Bastarda+9&family=Jersey+10&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="assets/pixel_art_small.png">
+        <title>Diamonds of Deception</title>
+    </head>
+
+    <body class="crime-page">
+        <main class="crime-page-container">
+            <div class="nav-wrapper">
+                <nav class="top-nav">
+                    <ul>
+                        <li><a id="game-link" href="#">Game</a></li>
+                        <li><a href="dossiers.html" class="active">Dossier</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="clue-enter">
+                <h1 class="selection-title">Character Aspects</h1>
+
+                <form class="clues">
+                    <label for="gender">Gender:</label>
+                    <select id="gender" name="gender">
+                        <option value="">--Select--</option>
+                        <option>Female</option>
+                        <option>Male</option>
+                    </select>
+
+                    <label for="hair">Hair color:</label>
+                    <select id="hair" name="hair">
+                        <option value="">--Select--</option>
+                        <option>Black</option>
+                        <option>Blonde</option>
+                        <option>Brunette</option>
+                    </select>
+
+                    <label for="vehicle">Vehicle:</label>
+                    <select id="vehicle" name="vehicle">
+                        <option value="">--Select--</option>
+                        <option>Walking</option>
+                        <option>Carriage</option>
+                    </select>
+
+                    <label for="hobby">Hobby:</label>
+                    <select id="hobby" name="hobby">
+                        <option value="">--Select--</option>
+                        <option>Painting</option>
+                        <option>Chess</option>
+                        <option>Singing</option>
+                        <option>Fishing</option>
+                    </select>
+
+                    <label for="food">Favorite food:</label>
+                    <select id="food" name="food">
+                        <option value="">--Select--</option>
+                        <option>Cassoulet</option>
+                        <option>Fish</option>
+                        <option>Stewed pears</option>
+                    </select>
+
+                    <label for="eyes">Eye color:</label>
+                    <select id="eyes" name="eyes">
+                        <option value="">--Select--</option>
+                        <option>Hazel</option>
+                        <option>Green</option>
+                        <option>Brown</option>
+                        <option>Blue</option>
+                    </select>
+
+                    <label for="accent">Accent:</label>
+                    <select id="accent" name="accent">
+                        <option value="">--Select--</option>
+                        <option>French</option>
+                        <option>British</option>
+                        <option>Romanian</option>
+                    </select>
+
+                    <button type="button" id="submitClues">Submit</button>
+                </form>
+            </div>
+        </main>
+
+        <!-- POPUP OVERLAY -->
+        <div id="popupOverlay"></div>
+
+        <!-- POPUP BOX -->
+        <div id="popupBox">
+            <h2 style="margin-top:0;">Matching Suspects</h2>
+            <div id="popupContent"></div>
+            <button id="closePopup">Close</button>
+        </div>
+
+    <script>
+        // SUSPECT DATABASE
+        const suspects = [
+            { name: "Elenor Dubois", gender: "Female", hair: "Black", vehicle: "Walking", hobby: "Painting", food: "Cassoulet", eyes: "Hazel", accent: "French" },
+            { name: "Isabelle Parfont", gender: "Female", hair: "Blonde", vehicle: "Walking", hobby: "Chess", food: "Fish", eyes: "Green", accent: "French" },
+            { name: "Yvonne Baviere", gender: "Female", hair: "Brunette", vehicle: "Carriage", hobby: "Singing", food: "Stewed pears", eyes: "Brown", accent: "British" },
+            { name: "Jeanne de Valois", gender: "Female", hair: "Blonde", vehicle: "Carriage", hobby: "Chess", food: "Cassoulet", eyes: "Hazel", accent: "French" },
+            { name: "Safiere Aguste", gender: "Female", hair: "Blonde", vehicle: "Carriage", hobby: "Chess", food: "Cassoulet", eyes: "Blue", accent: "French" },
+            { name: "Gabriel Martin", gender: "Male", hair: "Blonde", vehicle: "Carriage", hobby: "Singing", food: "Cassoulet", eyes: "Blue", accent: "Romanian" },
+            { name: "Louis Bernard", gender: "Male", hair: "Blonde", vehicle: "Carriage", hobby: "Fishing", food: "Cassoulet", eyes: "Blue", accent: "French" },
+            { name: "Antoine Moreau", gender: "Male", hair: "Blonde", vehicle: "Carriage", hobby: "Chess", food: "Cassoulet", eyes: "Hazel", accent: "British" }
+        ];
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const form = document.querySelector(".clues");
+            const submitBtn = document.getElementById("submitClues");
+
+            const popupOverlay = document.getElementById("popupOverlay");
+            const popupBox = document.getElementById("popupBox");
+            const popupContent = document.getElementById("popupContent");
+            const closePopup = document.getElementById("closePopup");
+
+            function openPopup(html) {
+                popupContent.innerHTML = html;
+                popupOverlay.style.display = "block";
+                popupBox.style.display = "block";
+            }
+
+            function closePopupWindow() {
+                popupOverlay.style.display = "none";
+                popupBox.style.display = "none";
+            }
+
+            closePopup.addEventListener("click", closePopupWindow);
+            popupOverlay.addEventListener("click", closePopupWindow);
+
+            // WARRANT POPUP
+            function openWarrantPopup(suspectName) {
+                openPopup(`
+                    <p>You have narrowed down your clues to one specific person:</p>
+                    <h3>${suspectName}</h3>
+                    <p>Would you like a warrant for their arrest?</p>
+
+                    <button id="yesWarrant" style="margin-right:10px;">Yes</button>
+                    <button id="noWarrant">No</button>
+                `);
+
+                document.getElementById("yesWarrant").onclick = () => {
+                    if (suspectName === "Jeanne de Valois") {
+                        window.location.href = "win.html";
+                    } else {
+                        window.location.href = "lose.html";
+                    }
+                };
+
+                document.getElementById("noWarrant").onclick = () => {
+                    closePopupWindow();
+                };
+            }
+
+            // FILTERING LOGIC
+            submitBtn.addEventListener("click", () => {
+                const filters = {
+                    gender: form.gender.value,
+                    hair: form.hair.value,
+                    vehicle: form.vehicle.value,
+                    hobby: form.hobby.value,
+                    food: form.food.value,
+                    eyes: form.eyes.value,
+                    accent: form.accent.value
+                };
+
+                const matches = suspects.filter(suspect =>
+                    Object.keys(filters).every(key =>
+                        filters[key] === "" || suspect[key] === filters[key]
+                    )
+                );
+
+                if (matches.length === 0) {
+                    openPopup("<p>No suspects match these clues.</p>");
+                    return;
+                }
+
+                if (matches.length === 1) {
+                    openWarrantPopup(matches[0].name);
+                    return;
+                }
+
+                openPopup(`
+                    <ul>
+                        ${matches.map(s => `<li>${s.name}</li>`).join("")}
+                    </ul>
+                `);
+            });
+        });
+
+        window.addEventListener("load", () => {
+                const lastPage = sessionStorage.getItem("lastCountryPage");
+                const gameLink = document.getElementById("game-link");
+
+                if (lastPage) {
+                gameLink.setAttribute("href", "maplocs/" + lastPage);
+                } else {
+                // fallback if no country visited yet
+                gameLink.setAttribute("href", "main_screen.html");
+                }
+            });
+
+    </script>
+
+</body>
+</html>
