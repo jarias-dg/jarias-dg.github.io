@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta name="robots" content="noindex">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="thegame.css" type="text/css">
+        <link rel="icon" type="image/png" href="../../assets/pixel_art_small.png">
+        <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Jacquarda+Bastarda+9&display=swap" rel="stylesheet">
+        <title>Play: Diamonds of Deception</title>
+    </head>
+    <body class="title_screen">
+        <main>
+            <audio id="bg_music" loop>
+                <source src="assets/0221.MP3" type="audio/mpeg">
+            </audio>
+            <div class="container">
+                <div class="left-side"></div>
+                <div class="right-side">
+                    <div class="title">
+                        <h1>Diamonds of 
+                            <br>  Deception</h1>
+                    </div>
+                    <div class="play-button">
+                        <a href="video.html">
+                            <button>Begin</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <script>
+            const music = document.getElementById("bg_music");
+
+            function startMusic() {
+                music.volume = 0.4; // lets not make them deaf
+                music.play();
+                document.removeEventListener("click", startMusic);
+            }
+
+            document.addEventListener("click", startMusic);
+        </script>
+    </body>
+</html>

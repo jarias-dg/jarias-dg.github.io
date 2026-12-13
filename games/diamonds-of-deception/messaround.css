@@ -1,0 +1,214 @@
+.title_screen {
+    /* background-image: url("assets/horizontal-image.png"); */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;   /* viewport height */
+    margin: 0;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;     /* left half (necklace), right half (title+button) */
+    /* align-items: center;*/           /* center items vertically in both halves */
+    height: 100%;
+}
+
+.right-side {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;  /* let's start from top */
+    padding-top: 250px;           /* push it down exactly where I want */
+    padding-right: 200px;
+    gap: 25px;
+}
+
+.title h1 {
+    font-family: 'Jacquard 24';
+    text-align: center;
+    font-size: 150px;
+    font-weight: 100;
+    color: #f5e6c8;
+    letter-spacing: 3px;
+    margin: 0;
+    /*gives an under shadow toward teh text*/
+    text-shadow:
+        0 0 5px #fff2cc,
+        0 0 10px #690603,
+        0 0 20px #270202;
+    /*to add some pizaz to the title cuz why not*/
+    animation: glowPulse 2.5s ease-in-out infinite alternate;
+}
+
+/*the actual animation for the glow*/
+@keyframes glowPulse {
+    from {
+        text-shadow:
+            0 0 5px #fff2cc,
+            0 0 10px #5f0e0e,
+            0 0 20px #6d1a1a;
+    }
+    to {
+        text-shadow:
+            0 0 10px #fff2cc,
+            0 0 20px #580a0a,
+            0 0 40px #792121;
+    }
+}
+
+/*let's get the play button to look more pretty twin*/
+.play-button button {
+    font-family: 'Jacquarda Bastarda 9';
+    font-size: 50px;
+    padding: 14px 40px;
+    background-color: #3a0f0f;
+    color: #f5e6c8;
+    border: 3px solid #3b2001;
+    cursor: pointer;
+    letter-spacing: 2px;
+    box-shadow:
+        0 0 10px #000,
+        inset 0 0 10px #000;
+    transition: all 0.2s ease;
+}
+
+/* This is for the hover effect */
+.play-button button:hover {
+    background-color: #5c2e1a;
+    box-shadow:
+        0 0 15px #ffffff,
+        inset 0 0 8px #000;
+    transform: scale(1.05);
+}
+
+/* This is for the click effect */
+.play-button button:active {
+    transform: scale(0.95);
+}
+
+/*Media quieriesiisrisdf*/
+
+/* tablet why must you exist (601px – 1024px) */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    body {
+        background-image: url("assets/vertical-image.png");
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .title h1 {
+        font-size: 100px;
+    }
+
+    .right-side {
+        padding-top: 80px;
+        padding-right: 0;   
+        align-items: center;
+    }
+
+}
+
+/* phone small and petite (0px – 600px) */
+@media (max-width: 600px) {
+
+    body {
+        background-image: url("assets/vertical-image.png");
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .title h1 {
+        font-size: 50px;
+    }
+
+    .right-side {
+        padding-top: 40px;
+        padding-right: 20px;
+    }
+
+    .play-button button {
+        font-size: 30px;
+        padding: 10px 25px;
+    }
+
+}
+
+/* small laptop screens, why would you have this big? (1100px) */
+@media (min-width: 1100px) {
+
+    .title_screen{
+        background-image: url("assets/horizontal-image.png");
+    }
+
+    .container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .title h1 {
+        font-size: 100px;
+    }
+
+    .right-side {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding-top: 100px;
+        padding-right: 200px;
+        gap: 25px;
+    }
+
+}
+
+@media (min-width: 1500px) {
+
+    .title_screen{
+        background-image: url("assets/horizontal-image.png");
+    }
+
+    .container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .title h1 {
+        font-size: 150px;
+    }
+
+    .right-side {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding-top: 250px;
+        padding-right: 200px;
+        gap: 25px;
+    }
+
+}
+
+
+/*main screen styling*/
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
+
+.main_screen {
+    background-color: #3a0f0f; /* red background */
+    height: 100vh;
+    width: 100vw;
+    font-family: 'Jacquard 24';
+}
+
+
+
+

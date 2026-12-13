@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="gamestyling.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Press Start 2P">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bitcount Single">
+    <title>Where in the World is La Femme Rouge?</title>
+</head>
+<body id="capetownbody">
+    <ul>
+        <li><a href="acme.html" target="_blank">ACME</a></li>
+        <li><a href="aboutus.html" target="_blank">About Us</a></li>
+        <li><a href="dossier.html" target="_blank">Dossiers</a></li>
+        <li><a href="credits.html" target="_blank">Credits</a></li>
+    </ul>
+
+    <div id="capetowngrid">
+        <div id="capetowntimebox">Cape Town<br><br>MONDAY, <span id="clock">1:30 PM</span></div>
+        <div id="capetownimgbox"> 
+            <img src="capetown.png">   
+        </div>
+        <div id="capetowntextbox"> 
+            <br> 
+            Cape Town is the legislative capital of South Africa. It is the country's oldest city and the seat of the Parliament of South Africa.[14] Cape Town is the country's second-largest city by population, after Johannesburg, and the largest city in the Western Cape.[15] The city is part of the City of Cape Town metropolitan municipality. The city is known for its harbour, its natural setting in the Cape Floristic Region, and for landmarks such as Table Mountain and Cape Point.
+        </div>
+        <div id="capetownbuttonsbox">
+            <a href="travelone.html">
+                <button id="capetowntravelbtn">TRAVEL</button>  
+            </a>
+            <a href="mapone.html">
+                <button id="capetownmapbtn">MAP</button>
+            </a>
+            <a href="capetowninvestigate.html" target="_blank">
+                <button id="capetowninvestigatebtn">INVESTIGATE</button>  
+            </a>
+            <a href="computer.html" target="_blank">
+                <button id="capetowncompbtn">COMPUTER</button>    
+            </a>
+        </div>
+
+            <div class="gameoverpopupthingy">
+                <div class="popupcontent">
+                    <h2>Game Over! You lose!</h2>
+                    <a href="fakeend.html">
+                        <button onclick="goToEnd()">Go to End Page</button>
+                    </a>
+                </div>
+            </div>
+
+        <script>
+            let hours = 1;
+            let minutes = 30;
+            let seconds = 0;
+
+            function clockTimer(){
+                seconds = seconds +1;
+
+                if (seconds == 60) {
+                    seconds = 0, minutes = minutes+1;
+                }
+
+                if (minutes == 60) {
+                    minutes = 0, hours = hours+1;
+                }
+
+                if (hours == 24) {
+                    hours = 0;
+                }
+
+                let period = "PM"
+                if (hours >= 12) {
+                    period = "AM";
+                }
+
+                let displayHoursThing = hours;
+                if (hours == 0) {
+                    displayHoursThing = 12;
+                }
+
+                if (hours > 12) {
+                    displayHoursThing = hours-12;
+                }
+
+                let displayMinsThing = minutes;
+                if (minutes < 10) {
+                    displayMinsThing = "0" + minutes;
+                }
+
+                let displaySecsThing = seconds;
+                if (seconds < 10) {
+                    displaySecsThing = "0" + seconds;
+                }
+
+                document.getElementById("clock").textContent = displayHoursThing + ":" + displayMinsThing + ":" + displaySecsThing + " " + period;
+                
+            function checkTheTime(){
+                    if (day === 3 && hour >= 17){
+                        document.getElementsByClassName(gameoverpopupthingy);
+                    }
+                }
+            }
+
+        setInterval(clockTimer, 1000);
+    </script>
+</body>
+</html> 

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="gamestyling.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Press Start 2P">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bitcount Single">
+    <title>Where is the World is La Femme Rouge?</title>
+</head>
+<body id="gridcomputer"> 
+    <div class="header">
+        <h3>Please remember to fill in all atrributes to receive the warrant!</h3>
+    </div>
+
+    <div class="suspectlist"></div> 
+    <div class="buttonsincomputer"> 
+        <div class="dropdown">
+            <button class="button" id="genderBtn">Gender:</button>
+            <div class="dropdown-content">
+                <p onclick="selectGender('Male')">Male</p> 
+                <p onclick="selectGender('Female')">Female</p>  
+            </div>  
+        </div>
+
+    <div class="dropdown"> 
+    <button class="button" id="hobbyBtn">Hobby:</button>
+        <div class="dropdown-content">
+          <p onclick="selectHobby('Painting')">Painting</p> 
+          <p onclick="selectHobby('Jogging')">Jogging</p>  
+          <p onclick="selectHobby('Fencing')">Fencing </p>  
+          <p onclick="selectHobby('Boxing')">Boxing</p>  
+        </div>
+    </div>
+
+    <div class="dropdown"> 
+    <button class="button" id="hairBtn">Hair:</button>
+        <div class="dropdown-content"> 
+            <p onclick="selectHair('Black')"> Black</p>
+            <p onclick="selectHair('Blonde')"> Blonde</p>
+            <p onclick="selectHair('Brown')"> Brown</p>
+            <p onclick="selectHair('Red')"> Red</p>
+        </div>
+    </div>
+
+    <div class="dropdown"> 
+    <button class="button" id="featureBtn">Features:</button>
+    <div class="dropdown-content">
+            <p onclick="selectFeature('Jewellery')"> Jewellery</p>
+            <p onclick="selectFeature('Freckles')"> Freckles</p>
+            <p onclick="selectFeature('Scar')"> Scar</p>
+            <p onclick="selectFeature('Dimples')"> Dimples</p>
+            <p onclick="selectFeature('Tattoo')"> Tattoo</p>
+        </div>
+    </div>
+
+    <div class="dropdown"> 
+    <button class="button" id="vehicleBtn">Vehicle:</button>
+    <div class="dropdown-content">
+            <p onclick="selectVehicle('Sports Car')"> Sports Car</p>
+            <p onclick="selectVehicle('Yacht')"> Yacht</p>
+            <p onclick="selectVehicle('Limousine')"> Limousine</p>
+            <p onclick="selectVehicle('Motorcycle')"> Motorcycle</p>
+        
+        </div>
+    </div>
+
+    <div class="dropdown"> 
+    <button class="button" id="accentBtn">Accent:</button>
+    <div class="dropdown-content">
+            <p onclick="selectAccent('Scottish')"> Scottish</p>
+            <p onclick="selectAccent('French')"> French</p>
+            <p onclick="selectAccent('Indian')"> Indian</p>
+            <p onclick="selectAccent('Korean')"> Korean</p>
+            <p onclick="selectAccent('Irish')"> Irish</p>
+            </div> 
+        </div>
+        <br>
+        <br>
+        <br>
+        <button type="button" onclick="warrant()" id="submitbtn">Submit Warrant</button>
+    </div>
+
+    <script> 
+        let chosenGender = "";
+        let chosenHobby = "";
+        let chosenHair = "";
+        let chosenFeature = "";
+        let chosenVehicle = "";
+        let chosenAccent = "";
+
+        let genderOptions = ["Male", "Female"];
+        let hobbyOptions = ["Painting", "Jogging", "Fencing", "Boxing"];
+        let hairOptions = ["Black", "Blonde", "Brown", "Red"];
+        let featureOptions = ["Jewellery", "Freckles", "Scar", "Dimples", "Tattoo"];
+        let vehicleOptions = ["Sports Car", "Yacht", "Limousine", "Motorcycle"];
+        let accentOptions = ["Scottish", "French", "Indian", "Korean", "Irish"];
+
+        let genderDropdownThing = document.getElementById("genderBtn").nextElementSibling;
+        genderDropdownThing.innerHTML = "";
+        for (let i=0; i<genderOptions.length; i++){
+            let p = document.createElement("p");
+            p.textContent = genderOptions[i];
+            p.onclick = function() {
+                selectGender(p.textContent);
+            };
+            genderDropdownThing.appendChild(p);
+        }
+
+        let hobbyDropdownThing = document.getElementById("hobbyBtn").nextElementSibling;
+        hobbyDropdownThing.innerHTML = "";
+        for (let i=0; i<hobbyOptions.length; i++){
+            let p = document.createElement("p");
+            p.textContent = hobbyOptions[i];
+            p.onclick = function() {
+                selectHobby(p.textContent);
+            };
+            hobbyDropdownThing.appendChild(p);
+        }
+
+        let hairDropdownThing = document.getElementById("hairBtn").nextElementSibling;
+        hairDropdownThing.innerHTML = "";
+        for (let i=0; i<hairOptions.length; i++){
+            let p = document.createElement("p");
+            p.textContent = hairOptions[i];
+            p.onclick = function() {
+                selectHair(p.textContent);
+            };
+            hairDropdownThing.appendChild(p);
+        }
+
+        let featureDropdownThing = document.getElementById("featureBtn").nextElementSibling;
+        featureDropdownThing.innerHTML = "";
+        for (let i=0; i<featureOptions.length; i++){
+            let p = document.createElement("p");
+            p.textContent = featureOptions[i];
+            p.onclick = function() {
+                selectFeature(p.textContent);
+            };
+            featureDropdownThing.appendChild(p);
+        }
+
+        let vehicleDropdownThing = document.getElementById("vehicleBtn").nextElementSibling;
+        vehicleDropdownThing.innerHTML = "";
+        for (let i=0; i<vehicleOptions.length; i++){
+            let p = document.createElement("p");
+            p.textContent = vehicleOptions[i];
+            p.onclick = function() {
+                selectVehicle(p.textContent);
+            };
+            vehicleDropdownThing.appendChild(p);
+        }
+
+        let accentDropdownThing = document.getElementById("accentBtn").nextElementSibling;
+        accentDropdownThing.innerHTML = "";
+        for (let i=0; i<accentOptions.length; i++){
+            let p = document.createElement("p");
+            p.textContent = accentOptions[i];
+            p.onclick = function() {
+                selectAccent(p.textContent);
+            };
+            accentDropdownThing.appendChild(p);
+        }
+
+        function selectGender(gender){
+            const button = document.getElementById("genderBtn");
+            chosenGender = gender;
+            button.textContent = "Gender: " + gender;
+        }
+
+        function selectHobby(hobby){
+            const button = document.getElementById("hobbyBtn");
+            chosenHobby = hobby;
+            button.textContent = "Hobby: " + hobby;
+        }
+
+        function selectHair(hair){
+            const button = document.getElementById("hairBtn");
+            chosenHair = hair;
+            button.textContent = "Hair: " + hair;
+        }
+
+        function selectFeature(feature){
+            const button = document.getElementById("featureBtn");
+            chosenFeature = feature;
+            button.textContent = "Features: " + feature;
+        }
+
+        function selectVehicle(vehicle){
+            const button = document.getElementById("vehicleBtn");
+            chosenVehicle = vehicle;
+            button.textContent = "Vehicle: " + vehicle;
+        }
+
+        function selectAccent(accent){
+            const button = document.getElementById("accentBtn");
+            chosenAccent = accent;
+            button.textContent = "Accent: " + accent;
+        }
+
+        //Generate Warrant: 
+        function warrant(){
+            let boxthing = document.querySelector(".suspectlist");
+
+            //Must input all values
+            if (chosenGender === "" || chosenHobby === "" || chosenHair === "" || chosenFeature === "" || chosenVehicle === "" || chosenAccent === "") { 
+                return false;
+            } 
+
+            if (chosenGender !== "Female" || chosenHobby !== "Boxing" || chosenHair !== "Red" || chosenFeature !== "Scar" || chosenVehicle !== "Limousine" || chosenAccent !== "Irish"){
+                boxthing.innerHTML = "At least one attribute is incorrect. Try again!";
+            } else {
+                boxthing.innerHTML = "Your suspect is Quinn Rennick! You now have a warrant to apprehend her.";
+            }
+        }
+    </script>
+</body>
+</html>

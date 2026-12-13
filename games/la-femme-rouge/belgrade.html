@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="gamestyling.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Press Start 2P">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bitcount Single">
+    <title>Where in the World is La Femme Rouge?</title>
+</head>
+<body id="belgradebody">
+    <ul>
+        <li><a href="acme.html" target="_blank">ACME</a></li>
+        <li><a href="aboutus.html" target="_blank">About Us</a></li>
+        <li><a href="dossier.html" target="_blank">Dossiers</a></li>
+        <li><a href="credits.html" target="_blank">Credits</a></li>
+    </ul>
+
+    <div id="belgradegrid">
+        <div id="belgradetimebox">Belgrade<br><br>SUNDAY, <span id="clock">6:00 PM</span></div>
+        <div id="belgradeimgbox"> 
+            <img src="belgrade.png">   
+        </div>
+        <div id="belgradetextbox"> 
+            <br> 
+            Belgrade is the capital and largest city of Serbia. It is located at the confluence of the Sava and Danube rivers and at the crossroads of the Pannonian Plain and the Balkan Peninsula.[10] According to the 2022 census, the population of Belgrade city proper stands at 1,197,114, its contiguous urban area has 1,298,661 inhabitants, while population of city's administrative area (which roughly corresponds to its metro area) totals 1,682,720 people.[11] It is one of the major cities of Southeast Europe and the third-most populous city on the river Danube.
+        </div>
+        <div id="belgradebuttonsbox">
+            <a href="travelone.html">
+                <button id="belgradetravelbtn" target="_blank">TRAVEL</button>  
+            </a>
+            <a href="mapone.html">
+                <button id="belgrademapbtn">MAP</button>  
+            </a>
+            <a href="belgradeinvestigate.html" target="_blank">
+                <button id="belgradeinvestigatebtn">INVESTIGATE</button> 
+            </a>
+            <a href="computer.html" target="_blank">
+                <button id="belgradecompbtn">COMPUTER</button>   
+            </a> 
+        </div>
+
+            <div class="gameoverpopupthingy">
+                <div class="popupcontent">
+                    <h2>Game Over! You lose!</h2>
+                    <a href="fakeend.html">
+                        <button onclick="goToEnd()">Go to End Page</button>
+                    </a>
+                </div>
+            </div>
+
+    <script>
+        let hours = 6;
+        let minutes = 0;
+        let seconds = 0;
+
+        function clockTimer(){
+            seconds = seconds +1;
+
+            if (seconds == 60) {
+                seconds = 0, minutes = minutes+1;
+            }
+
+            if (minutes == 60) {
+                minutes = 0, hours = hours+1;
+            }
+
+            if (hours == 24) {
+                hours = 0;
+            }
+
+            let period = "PM";
+            if (hours >= 12) {
+                period = "AM";
+            }
+
+            let displayHoursThing = hours;
+            if (hours == 0) {
+                displayHoursThing = 12;
+            }
+
+            if (hours > 12) {
+                displayHoursThing = hours-12;
+            }
+
+            let displayMinsThing = minutes;
+            if (minutes < 10) {
+                displayMinsThing = "0" + minutes;
+            }
+
+            let displaySecsThing = seconds;
+            if (seconds < 10) {
+                displaySecsThing = "0" + seconds;
+            }
+
+            document.getElementById("clock").textContent = displayHoursThing + ":" + displayMinsThing + ":" + displaySecsThing + " " + period;
+        function checkTheTime(){
+                    if (day === 3 && hour >= 17){
+                        document.getElementsByClassName(gameoverpopupthingy);
+                    }
+                }
+            }
+
+        setInterval(clockTimer, 1000);
+    </script>
+</body>
+</html> 

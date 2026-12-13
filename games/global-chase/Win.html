@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Chase - Mission Success</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #1A1A1A;
+            font-family: 'Roboto Serif', serif;
+            color: #FFFFFF;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: radial-gradient(circle at 10% 20%, #2C2C2C 0%, #1A1A1A 90%);
+            padding: 20px;
+        }
+        .win-container {
+            background-color: #2C2C2C;
+            border: 3px solid #FFD700;
+            border-radius: 12px;
+            padding: 40px;
+            width: 90%;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 0 50px rgba(255,215,0,0.3);
+        }
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 3rem;
+            color: #FFD700;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.2rem;
+            margin: 20px 0;
+            line-height: 1.6;
+        }
+        /* Fixed button style - matches your image */
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            color: #FFD700;
+            text-decoration: none;
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            border: 2px solid #FFD700;
+            padding: 10px 25px;
+            border-radius: 50px;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            background-color: transparent;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #FFD700;
+            color: #1A1A1A;
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(255,215,0,0.6);
+        }
+        .btn:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body>
+    <div class="win-container">
+        <h1>🏆 MISSION SUCCESS! 🏆</h1>
+        <p>You have arrested Yalwa Ugochukwu, the master thief who stole the Golden Mask of Tutankhamun.</p>
+        <p>The mask is recovered. Justice wins all because of you.</p>
+        <a href="index.html" class="btn">← RETURN TO HEADQUARTERS</a>
+    </div>
+</body>
+</html>

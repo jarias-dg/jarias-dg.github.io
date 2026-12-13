@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta name="robots" content="noindex">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="thegame.css" type="text/css">
+        <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Jacquarda+Bastarda+9&family=Jersey+10&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="../../assets/pixel_art_small.png">
+        <title>Video</title>
+    </head>
+    <body>
+        <main class="video">
+            <div id="name-popup" class="popup-overlay">
+                <div class="popup-box">
+                    <h2>Enter your Name, Detective</h2>
+                    <input type="text" id="player-name" placeholder="Your Name here">
+                    <button id="start-btn">Begin</button>
+                </div>
+            </div>
+            <div class="video-container">
+                <video width="640" height="480" controls autoplay>
+                <source src="assets/Paris.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="button-container">
+                <a href="main_screen.html">
+                    <button>Continue</button>
+                </a>
+            </div>
+        </main>
+
+        <script>
+            const popup = document.getElementById("name-popup");
+            const startBtn = document.getElementById("start-btn");
+            const playerNameInput = document.getElementById("player-name");
+            const video = document.querySelector("video");
+
+            // pause video until the name of our trusty detective is entered
+            video.pause();
+
+            startBtn.addEventListener("click", () => {
+                const name = playerNameInput.value.trim();
+                if (name) {
+                sessionStorage.setItem("playerName", name); // saves name for later use, might use this code but ill comment it for now
+                popup.style.display = "none"; // hides the popup twin
+                video.play(); // start the video!
+                } else {
+                alert("Please enter your name!");
+                }
+            });
+        </script>
+    </body>
+</html>
