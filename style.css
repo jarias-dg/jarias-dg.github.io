@@ -79,3 +79,19 @@ html{scroll-padding-top:5.5rem}}
 .btn{display:inline-block;padding:.7rem 1.4rem;background:var(--orange);color:var(--ink);font-weight:600;text-decoration:none;border:2px solid var(--orange)}
 .btn.alt{background:transparent;color:inherit;border-color:currentColor}
 .btn:hover{transform:scale(1.04)}
+/* picture zoom */
+.p-art img{cursor:zoom-in}
+dialog.zoom{width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;border:0;padding:0;background:var(--ink);overflow:auto}
+dialog.zoom[open]{display:flex}
+dialog.zoom img{margin:auto;max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in;background:#fff}
+dialog.zoom.full img{max-width:none;max-height:none;width:max(1400px,100%);height:auto;cursor:zoom-out}
+dialog.zoom .close{position:fixed;top:.8rem;right:1.2rem;margin:0;float:none;border:2px solid var(--cream);z-index:1}
+
+/* teaching view: banner on top, exercises together underneath */
+.gallery h4{margin:.6rem 0 .2rem;font:400 2.2rem/1 var(--display);text-transform:uppercase}
+.gallery figure p:not(.buttons){margin:0 0 .6rem}
+.grid[data-view="Teaching"] .card{grid-column:span 3}
+.grid[data-view="Teaching"] .card .art{aspect-ratio:4/3}
+.grid[data-view="Teaching"] .card.banner{grid-column:1/-1}
+.grid[data-view="Teaching"] .card.banner .art{aspect-ratio:5/2}
+@media(max-width:600px){.grid[data-view="Teaching"] .card{grid-column:span 6}}

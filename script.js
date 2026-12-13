@@ -6,9 +6,7 @@ const work = (title, category, image, text, role, gallery) =>
 const video = (youtube, label) => ({ youtube, label });
 const spotify = (show, label) => ({ spotify: show, label });
 const note = text => ({ note: text });
-const game = (folder, title, category, text) => ({ title, category, image: `images/games/${folder}-card.webp`,
-  info: [["The game", text], ["Made by", "8th grade students, Advanced IT, learning JavaScript. Inspired by the DOS game <i>Where in the World is Carmen Sandiego?</i>"]],
-  gallery: [{ play: folder, shot: `images/games/${folder}.webp`, label: title }] });
+const game = (play, label, text) => ({ play, shot: `images/games/${play}.webp`, label, text });
 const contest = "I designed this proposal and submitted it to a design contest on Designcontest.com.";
 
 const projects = [
@@ -68,7 +66,7 @@ const projects = [
     "A stationery shop in Bogotá.",
     "Founder and designer: brand identity.",
     g("papeleria", ["logo", ["mockup", "Bag and card mockup"]])),
-  { title: "Teaching media, design and web", category: "Teaching", image: "images/teaching/card.webp",
+  { title: "Teaching media, design and web", category: "Teaching", image: "images/teaching/card.webp", banner: "images/teaching/banner.webp",
     info: [["What I teach", "IT/ICT, Media &amp; Design and AP Cybersecurity."],
            ["Curriculum", "A Media &amp; Design curriculum covering graphic design, visual communication and media production."],
            ["Approach", "Project-based learning that connects the classroom with real-world applications, from students' first lines of HTML, CSS and JavaScript."]] },
@@ -86,10 +84,16 @@ const projects = [
     "Student-led podcasts from the 2025/2026 Media Studies program, on football culture, the ethics of AI and true crime.",
     "Media &amp; Design teacher.",
     [spotify("1VLQASDLAmTJ0fyexsGvJL", "GAAQ Media Studies Podcasts")]),
-  game("diamonds-of-deception", "Diamonds of Deception", "Games", "Paris, 1785: a priceless necklace is at the centre of a deception. Question witnesses and travel to find the culprit."),
-  game("who-stole-the-mona-lisa", "Who Stole the Mona Lisa?", "Games", "The painting has vanished from the Louvre. Follow witness clues from city to city and name the thief before time runs out."),
-  game("global-chase", "Global Chase", "Games", "Tutankhamun's golden mask has been stolen. Collect clues around the world and arrest the right suspect against the clock."),
-  game("la-femme-rouge", "La Femme Rouge", "Games", "A woman in red was seen leaving a museum in Cairo. Investigate city by city to track her down."),
+  work("Student games", "Teaching", "games/card",
+    "8th grade students in Advanced IT built these games to learn advanced HTML and CSS and the basics of JavaScript. They are inspired by the DOS game <i>Where in the World is Carmen Sandiego?</i>",
+    "IT teacher.",
+    [
+      note("A class exercise in advanced HTML and CSS, and JavaScript basics. Play each game on a computer."),
+      game("diamonds-of-deception", "Diamonds of Deception", "Paris, 1785: a priceless necklace is at the centre of a deception. Question witnesses and travel to find the culprit."),
+      game("who-stole-the-mona-lisa", "Who Stole the Mona Lisa?", "The painting has vanished from the Louvre. Follow witness clues from city to city and name the thief before time runs out."),
+      game("global-chase", "Global Chase", "Tutankhamun's golden mask has been stolen. Collect clues around the world and arrest the right suspect against the clock."),
+      game("la-femme-rouge", "La Femme Rouge", "A woman in red was seen leaving a museum in Cairo. Investigate city by city to track her down."),
+    ]),
   work("Muzeeo", "Proposals", "proposals/muzeeo-cover", "Logo proposal for Muzeeo.", contest,
     g("proposals", [1,2,3,4,5,6].map(n => `muzeeo-${n}`))),
   work("Elliot Nicks Real Estate", "Proposals", "proposals/elliot-cover", "Logo and business card proposal. Contact details are fictional, for the mockup.", contest,
@@ -118,7 +122,7 @@ const art = (p, i) => p.image ? `<img src="${p.image}" alt="${p.title}" loading=
 function piece(p, item, n) {
   if (item.note) return `<p class="note">${item.note}</p>`;
   if (item.spotify) return `<figure><iframe class="spotify" src="https://open.spotify.com/embed/show/${item.spotify}" title="${item.label}" allow="encrypted-media; clipboard-write; fullscreen; picture-in-picture" loading="lazy"></iframe><figcaption>${item.label}. <a href="https://open.spotify.com/show/${item.spotify}" target="_blank" rel="noopener">Listen on Spotify</a></figcaption></figure>`;
-  if (item.play) return `<figure><img src="${item.shot}" alt="${item.label}, screenshot"><p class="buttons"><a class="btn" href="games/${item.play}/index.html" target="_blank" rel="noopener">Play the game</a> <a class="btn alt" href="https://github.com/jarias-dg/jarias-dg.github.io/tree/main/games/${item.play}" target="_blank" rel="noopener">View the code</a></p><figcaption>Best played on a computer.</figcaption></figure>`;
+  if (item.play) return `<figure><h4>${item.label}</h4><p>${item.text}</p><img src="${item.shot}" alt="${item.label}, screenshot"><p class="buttons"><a class="btn" href="games/${item.play}/index.html" target="_blank" rel="noopener">Play the game</a> <a class="btn alt" href="https://github.com/jarias-dg/jarias-dg.github.io/tree/main/games/${item.play}" target="_blank" rel="noopener">View the code</a></p><figcaption>Best played on a computer.</figcaption></figure>`;
   if (item.youtube) return `<figure><iframe src="https://www.youtube-nocookie.com/embed/${item.youtube}" title="${item.label}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption>${item.label}. <a href="https://youtu.be/${item.youtube}" target="_blank" rel="noopener">Watch on YouTube</a></figcaption></figure>`;
   const [src, caption] = [].concat(item);
   return `<figure><img src="${src}" alt="${caption || `${p.title}, piece ${n + 1}`}" loading="lazy">${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
@@ -130,11 +134,13 @@ const dialog = document.querySelector("#project");
 
 function render(filter) {
   grid.innerHTML = "";
+  grid.dataset.view = filter;
   projects.forEach((p, i) => {
     if (filter !== "All" && p.category !== filter) return;
     const card = document.createElement("button");
-    card.className = "card";
-    card.innerHTML = `<span class="art">${art(p, i)}</span><h3>${p.title}</h3><span>${p.category}</span>`;
+    const banner = filter === "Teaching" && p.banner;
+    card.className = banner ? "card banner" : "card";
+    card.innerHTML = `<span class="art">${art(banner ? { ...p, image: p.banner } : p, i)}</span><h3>${p.title}</h3><span>${p.category}</span>`;
     card.onclick = () => open(p, i);
     grid.append(card);
   });
@@ -142,7 +148,7 @@ function render(filter) {
 function open(p, i) {
   dialog.querySelector(".p-art").innerHTML = p.gallery
     ? `<div class="gallery">${p.gallery.map((item, n) => piece(p, item, n)).join("")}</div>`
-    : art(p, i);
+    : art(p.banner ? { ...p, image: p.banner } : p, i);
   dialog.querySelector("h3").textContent = p.title;
   dialog.querySelector("dl").innerHTML = p.info
     .map(([t, v]) => `<dt>${t}</dt><dd>${v}</dd>`).join("");
@@ -163,3 +169,32 @@ dialog.onclose = () => { dialog.querySelector(".p-art").innerHTML = ""; };
 dialog.querySelector(".close").onclick = () => dialog.close();
 dialog.onclick = e => { if (e.target === dialog) dialog.close(); };
 render("All");
+
+// click a picture to see it large; click again for full size, then scroll to move around
+const zoom = document.createElement("dialog");
+zoom.className = "zoom";
+zoom.setAttribute("aria-label", "Enlarged picture");
+zoom.innerHTML = `<button class="close" type="button">Close</button><img alt="">`;
+document.body.append(zoom);
+const big = zoom.querySelector("img");
+function enlarge(img) {
+  big.src = img.src;
+  big.alt = img.alt;
+  zoom.classList.remove("full");
+  zoom.showModal();
+  zoom.scrollTo(0, 0);
+}
+const art_ = dialog.querySelector(".p-art");
+art_.addEventListener("click", e => { if (e.target.tagName === "IMG") enlarge(e.target); });
+art_.addEventListener("keydown", e => {
+  if (e.target.tagName === "IMG" && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); enlarge(e.target); }
+});
+new MutationObserver(() => art_.querySelectorAll("img").forEach(i => { i.tabIndex = 0; i.setAttribute("role", "button"); i.title = "Click to enlarge"; }))
+  .observe(art_, { childList: true, subtree: true });
+big.onclick = e => {
+  const r = big.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+  if (!zoom.classList.toggle("full")) return;
+  zoom.scrollTo(x * big.offsetWidth - zoom.clientWidth / 2, y * big.offsetHeight - zoom.clientHeight / 2);
+};
+zoom.querySelector("button").onclick = () => zoom.close();
+zoom.onclick = e => { if (e.target === zoom) zoom.close(); };
