@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta name="robots" content="noindex">
+        <link rel="icon" type="image/x-icon" href="Assets/logo.png">
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Pixelify Sans">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Orbitron">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Play">
+        <title>Where in the World is the Mona Lisa</title>
+    </head>
+    <body class="map-page">
+        <div class="everything">
+            <header class="index">
+                <h1>Where Would You Like to Travel?</h1>
+            </header>
+            
+            <div class="map-container">
+                <img src="Assets/map2.png" alt="World Map" usemap="#image-map">
+                <map name="image-map">
+                    <area target="_self" alt="" title="" href="cairo.html" coords="427,354,10" shape="circle" onclick="useTime(10)">
+                    <area target="_self" alt="" title="" href="algiers.html" coords="232,305,9" shape="circle" onclick="useTime(10)">
+                    <area target="_self" alt="" title="" href="madrid.html" coords="199,263,9" shape="circle" onclick="useTime(10)">
+                    <area target="_self" alt="" title="" href="moscow.html" coords="430,119,9" shape="circle" onclick="useTime(10)">
+                </map>
+            </div>
+        </div>
+        <script src="time.js"></script>
+    </body>
+</html>

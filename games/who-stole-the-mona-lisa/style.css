@@ -1,0 +1,855 @@
+/*===================== GLOBAL CSS =====================*/
+.everything{
+    line-height: 1.5; /*increase readbility*/
+    width: 100%;
+    max-width: 100%;
+    background-color: #535353;
+    margin: 0;
+    gap: 10px;
+    font-family: Orbitron;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+}
+
+body{
+    background-color: #535353;
+}
+
+header, aside, figure, nav, main, footer{
+    padding: 5px;
+    margin: 10px;
+    background-color: #111827;
+    color: whitesmoke;
+    text-align: center;
+}
+
+h2 + p{
+    text-align: justify;
+    padding: 20px;
+    font-family: Play;
+    font-size: 20px;
+}
+
+h2{
+    font-size: 25px;
+}
+
+header.index{
+    font-family: Pixelify Sans;
+    font-size: 24px;
+    color: white;
+    text-shadow: 1px 1px 4px #0ff; 
+    margin-bottom: 15px;
+    min-width:97%;
+}
+
+header{
+    grid-row: 1;
+    grid-column: 1 / span 4;
+    width: 95%;
+    font-size: 40px;
+}
+
+footer{
+    grid-column: 1 / span 4;
+    grid-row: 5;
+}
+
+/* ================ paris.html ================ */
+aside{
+    grid-column: 1 / span 2;
+    grid-row: 2;
+    width: 110%;
+    margin: 0 10px;
+}
+
+figure{
+    grid-column: 1 / span 2;
+    grid-row: 3 / span 2;
+    width: 110%;
+    margin: 0 10px;
+    padding: 0;
+}
+
+nav.index{
+    padding: 20px 5px;
+    display: flex;
+    align-items: center;
+}
+
+main{
+    grid-column: 3 / span 2;
+    grid-row: 2 / span 2;
+    width:88%;
+    margin-left: 90px;
+}
+
+nav{
+    grid-column: 3 / span 2;
+    grid-row: 4;
+    margin-left: 90px;
+}
+
+.agent-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.agent-box input {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #333;
+}
+
+.agent-box button {
+    padding: 10px 20px;
+    font-family: 'Orbitron', sans-serif;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.agent-box button:hover {
+    transform: scale(1.05);
+}
+
+
+.icons{
+    padding: 3px;
+    margin: 5px 40px;
+}
+
+nav .link {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    text-decoration: none;
+    transition: all ease 1s;
+    margin: 0 20px;
+}
+
+nav .link p {
+    margin: 5px 0 0 0;  
+    width: 160px;
+}
+
+.link:link{
+    background-color: #283241;
+    color: white;
+}
+
+.link:visited{
+    color:white;
+}
+
+.link:hover{
+    background-color: #535353;
+}
+
+.link:active{
+    background-color: #383838;
+}
+
+/* BIG SCREEN (FOR MR JUAN ONLY) */
+@media (min-width: 1400px) {
+
+    .everything {
+        max-width: 1400px;   /* prevents it from stretching too wide */
+        margin: 0 auto;      /* center the whole layout */
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    header {
+        font-size: 50px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    h2 + p {
+        font-size: 22px;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    figure {
+        width: 100%;
+    }
+
+    main {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    nav {
+        margin-left: 0;
+        justify-content: space-evenly;
+    }
+
+    nav .link {
+        margin: 0 30px;
+    }
+
+    /* DOSSIER BIG SCREEN */
+    #dossier-box {
+        width: 1300px;
+    }
+
+    .dossier-nav {
+        width: 1300px;
+    }
+
+    /* CRIME PAGE */
+    .crime-container {
+        max-width: 1400px;
+        margin: 20px auto;
+    }
+
+    /* WARRANT BOX */
+    .warrant-box {
+        width: 50%;
+    }
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+    .everything{
+        grid-template-columns: auto auto;
+    }
+
+    header{
+        grid-column: 1 / span 2;
+        grid-row: 1;
+        width: 93%;
+    }
+
+    aside{
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    figure{
+        grid-column: 1;
+        grid-row: auto;
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    figure img{
+        width: 100%;
+        height: auto;
+        margin: 20px;
+        display: block;
+    }
+
+    main.index{
+        grid-column: 2;
+        grid-row: 2;
+        max-width: 20%;
+    }
+
+    nav{
+        grid-column: 1 / span 2;
+        grid-row: 5;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        width:100%;
+    }
+
+    nav .link{
+        width: 100%;
+        margin: 20px;
+    }
+
+    footer{
+        grid-column: 1 / span 2;
+        grid-row:6 ;
+    }
+}
+
+
+/* PHONE */
+@media (max-width: 600px) {
+
+    .everything{
+        display: grid;
+        grid-template-columns: auto;
+        width: 100%;
+    }
+
+    header, aside, figure, main, nav, footer{
+        grid-column: 1;
+        width: 98%;
+        margin: 5px 0;
+    }
+
+    main.index, nav.index{
+        max-width: 95%;
+    }
+
+    nav{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        grid-row: 5;
+    }
+
+    nav .link{
+        width: 45%;
+        margin: 5px 0;
+    }
+
+    aside{
+        grid-row: 2;
+    }
+
+    figure{
+        grid-row: 3;
+        width: 100%;
+        margin: 0 auto;
+        display: block;
+    }
+
+    main{
+        grid-row: 4;
+    }
+}
+
+/* ================ START.HTML ================ */
+
+body.start-page {
+    min-height: 100vh;
+    margin: 0;
+    max-height: 100%;
+    background:  #0f172a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Orbitron;  
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.premise-box {
+    max-width: 750px;
+    background-color: #111827;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.8);
+    margin: 40px auto;
+
+}
+
+.premise-box h1 {
+    font-family: Pixelify Sans;
+    font-size: 36px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.premise-box p {
+    font-family: Play;
+    line-height: 1.6;
+    font-size: 18px;
+    text-align: justify;
+}
+
+.start-button {
+    padding: 18px 45px;
+    font-size: 20px;
+    background-color: #283241;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: Orbitron;
+    transition: all 0.3s ease;
+}
+
+.start-button:hover {
+    background-color: #535353;
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #ffffff50;
+}
+
+#missionBox {
+    display: none;
+}
+
+
+@media (max-width: 1024px) {
+    .premise-box{
+        max-width: 80%;
+        margin: 10px 10px;
+    }
+}
+
+/* ================= DOSSIER BOX ================= */
+#dossier-box {
+    width: 1100px;
+    min-height: 520px;
+    background: #0f1a26;
+    border-left: 6px solid #cfcfcf;
+    border-right: 6px solid #cfcfcf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+    box-sizing: border-box;
+}
+
+/* ================= SUSPECT ================= */
+.suspect {
+    width: 100%;
+    display: none; /* js controls visibility */
+    flex-direction: row;
+    padding: 40px;
+    gap: 40px;
+    box-sizing: border-box;
+}
+
+/* LEFT IMAGE PANEL */
+.image-panel {
+    flex: 1;
+    background: #162332;
+    border: 4px solid #cfcfcf;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-panel img {
+    width: 80%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* INFO BOX */
+.info-box {
+    background: #162332;
+    border: 4px solid #cfcfcf;
+    padding: 25px;
+    color: white;
+    text-align: center;
+}
+
+.info-box h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.info-box p {
+    margin: 6px 0;
+    font-size: 16px;
+    font-family: Orbitron;
+}
+
+/* ARROW BOX */
+.arrow-box {
+    background: #162332;
+    border: 4px solid #cfcfcf;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    margin-top: 20px;
+}
+
+.arrow-box button {
+    background: #0f1a26;
+    border: 3px solid #cfcfcf;
+    color: white;
+    font-size: 24px;
+    width: 60px;
+    height: 45px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.arrow-box button:hover {
+    background: #1e2e40;
+}
+
+/*  NAV  */
+.dossier-nav {
+    width: 1100px;
+    background: #162332;
+    border: 4px solid #cfcfcf;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+    margin: 20px auto;
+}
+
+.link {
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.icons {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 5px;
+}
+
+/*  MOBILE  */
+@media (max-width: 768px) {
+
+    #dossier-box {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .suspect {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .image-panel img {
+        width: 100%;
+    }
+
+    .arrow-box {
+        padding: 0 20px;
+    }
+
+    .dossier-nav {
+        width: 95%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+/*================= MAP1.HTML ================= */
+body.map-page {
+    margin: 0;
+    background: #0f172a;
+    font-family: Orbitron;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.map-page .everything {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.map-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #111827;
+    padding: 20px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.8);
+}
+
+.map-container img {
+    display: block;
+    height: auto;
+}
+
+
+
+@media (max-width: 768px) {
+    .map-container img {
+        width: 95%;
+    }
+}
+
+/*================= WITNESS.HTML =================*/
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .everything{
+        grid-template-columns: auto;
+    }
+    main.index {
+        flex-direction: column;
+        padding: 30px;
+        gap: 40px;
+        grid-row: 3;
+        grid-column: 1;
+        width: 93%;
+    }
+}
+
+/* ================ ENDING PAGE ================ */
+
+.warrant-box {
+    grid-column: 1 / span 4;
+    grid-row: 2 / span 2;
+    width: 60%;
+    margin: 60px auto;
+    padding: 50px;
+    background: #111827;
+    border: 5px solid #cfcfcf;
+    text-align: center;
+}
+
+.warrant-box h2 {
+    font-size: 38px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.suspect-name {
+    font-size: 34px;
+    font-weight: bold;
+    color: #ff5555;
+    margin-bottom: 30px;
+}
+
+.warrant-box p {
+    font-family: Play;
+    font-size: 20px;
+    margin: 15px 0;
+    text-align: justify;
+}
+
+.restart {
+    margin-top: 40px;
+}
+
+.restart a {
+    padding: 15px 40px;
+    background: #283241;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-family: Orbitron;
+    transition: 0.3s;
+}
+
+.restart a:hover {
+    background: #535353;
+    transform: scale(1.05);
+}
+
+.suspect-buttons{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.suspect-buttons button {
+    text-decoration: none;
+    width: 100%;       /* make all buttons fill their grid cell */
+    height: 60px;      /* optional: set a fixed height for uniformity */
+    padding: 0;        /* remove extra padding to keep height consistent */
+    font-family: Orbitron;
+    background: #283241;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* centers text inside button */
+}
+
+.suspect-buttons button:hover {
+    background: #535353;
+    transform: scale(1.05);
+}
+
+.check-link{
+    margin-top: 40px;
+}
+
+.check-link a{
+    padding: 15px 40px;
+    background: #283241;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-family: Orbitron;
+}
+
+.check-link a:hover{
+    background: #535353;
+}
+
+.suspect-select{
+    grid-column: 1 / span 4;
+    grid-row: 2;
+    width: 60%;
+    margin: 60px auto;
+    padding: 40px;
+}
+
+.help-box{
+    background: #162332;
+    border: 3px solid #cfcfcf;
+    padding: 20px;
+    margin: 25px auto;
+    width: 60%;
+}
+
+.help-box a{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 25px;
+    background: #283241;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.help-box a:hover{
+    background: #535353;
+}
+
+@media (max-width: 900px) {
+    .suspect-buttons {
+        grid-template-columns:auto auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .suspect-buttons {
+        grid-template-columns: auto;
+    }
+
+    .suspect-select, .help-box {
+        width: 90%;
+        padding: 30px;
+    }
+}
+
+/*===================== CRIME.HTML =====================*/
+.crime-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin: 10px 50px;
+    max-width: 1200px;
+    flex-wrap: wrap;
+    background-color: #0f172a;
+    padding: 25px;
+}
+
+.lisbon-page aside{
+    grid-column: 1 / span 4;
+    grid-row: 2;
+    width: 97%;
+    margin: 0 auto;
+}
+
+.lisbon-page .suspect-select{
+    grid-column: 1 / span 4;
+    grid-row: 3;
+}
+
+.clue-box {
+    flex: 1;
+    min-width: 500px;
+    background-color: #162332;
+    border: 4px solid #cfcfcf;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.clue-box label {
+    font-family: Orbitron;
+    color: white;
+    margin-top: 10px;
+}
+
+.clue-box select, .clue-box button {
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #333;
+    font-family: Orbitron;
+    font-size: 16px;
+}
+
+.clue-box button {
+    margin-top: 20px;
+    background-color: #283241;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.clue-box button:hover {
+    background-color: #535353;
+    transform: scale(1.05);
+}
+
+/* SUSPECT DISPLAY PANEL */
+.suspect-display {
+    flex: 1;
+    min-width: 500px;
+    background-color: #162332;
+    border: 4px solid #cfcfcf;
+    padding: 30px;
+    text-align: center;
+    margin: 10px;
+}
+
+.suspect-display h2 {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.suspect-display .suspect-name {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ff5555;
+    margin-bottom: 20px;
+}
+
+.suspect-display img {
+    width: 80%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .crime-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .clue-box, .suspect-display {
+        width: 90%;
+    }
+
+    .suspect-display img {
+        width: 50%;
+    }
+}

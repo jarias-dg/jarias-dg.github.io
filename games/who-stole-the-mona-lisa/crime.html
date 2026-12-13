@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crime Report</title>
+    <link rel="icon" type="image/x-icon" href="Assets/logo.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Pixelify+Sans">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Orbitron">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Play">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="crime-page">
+    <div class="everything">
+        <header class="index">
+            <h1>Who's the thief??</h1>
+        </header>
+        <div class="crime-container">
+
+            <!-- LEFT SIDE: CLUE SELECTION -->
+            <div class="clue-box">
+                <label>Gender</label>
+                <select id="gender">
+                    <option>-----</option>
+                    <option>Female</option>
+                    <option>Male</option>
+                </select>
+
+                <label>Hair</label>
+                <select id="hair">
+                    <option>-----</option>
+                    <option>Black</option>
+                    <option>Brown</option>
+                    <option>Blonde</option>
+                </select>
+
+                <label>Accent</label>
+                <select id="accent">
+                    <option>-----</option>
+                    <option>French</option>
+                    <option>American</option>
+                    <option>British</option>
+                </select>
+
+                <label>Eyes</label>
+                <select id="eyes">
+                    <option>-----</option>
+                    <option>Grey</option>
+                    <option>Blue</option>
+                    <option>Brown</option>
+                </select>
+
+                <label>Hobby</label>
+                <select id="hobby">
+                    <option>-----</option>
+                    <option>Art</option>
+                    <option>Reading</option>
+                    <option>Cooking</option>
+                </select>
+
+                <label>Vehicle</label>
+                <select id="vehicle">
+                    <option>-----</option>
+                    <option>Car</option>
+                    <option>Motorcycle</option>
+                    <option>Underage</option>
+                </select>
+
+                <button class="clue-button" type="button">Enter</button>
+            </div>
+
+            <!-- RIGHT SIDE: SUSPECT DISPLAY -->
+            <div class="suspect-display">
+                <h2 id="warrant-text"></h2>
+                <div class="suspect-name" id="result">Select clues</div>
+                <img id="suspect-img" src="Assets/witness.png">
+            </div>
+
+            <nav class="index dossier-nav">
+                <a class="link" href="dossier.html">
+                    <img width="60px" height="50px" src="Assets/file.png" class="icon2 icons">
+                    <p>CRIME</p>
+                </a>
+                <a href="javascript:history.back()" class="link">
+                    <img width="60px" height="50px" src="Assets/back.png" class="icon2 icons">
+                    <p>Back</p>
+                </a>
+                <a class="link" href="map1.html">
+                    <img width="60px" height="50px" src="Assets/plane.pn.png" class="icon2 icons">
+                    <p>TRAVEL</p>
+                </a>
+            </nav>
+
+        </div>
+
+        <footer class="index">
+            <p>&copy; 2026 Where in the World is the Mona Lisa</p>
+        </footer>
+    </div>
+
+    <script>
+        document.querySelector(".clue-button").onclick = function() {
+
+            let g = document.getElementById("gender").value;
+            let h = document.getElementById("hair").value;
+            let a = document.getElementById("accent").value;
+            let e = document.getElementById("eyes").value;
+            let ho = document.getElementById("hobby").value;
+            let v = document.getElementById("vehicle").value;
+
+            let result = "";
+            let count = 0;
+            let last = "";
+            let img = "";
+
+            // NEW LINE
+            let warrant = document.getElementById("warrant-text");
+
+            // 1 Louka (correct)
+            if ((g=="Male"||g=="-----")&&(h=="Brown"||h=="-----")&&(a=="French"||a=="-----")&&(e=="Blue"||e=="-----")&&(ho=="Art"||ho=="-----")&&(v=="Motorcycle"||v=="-----")){
+                result+="Louka Casimir<br>"; 
+                count++; 
+                last="Louka Casimir"; 
+                img="Assets/louka-casimir.png";
+            }
+
+            // (ALL YOUR SUSPECTS — unchanged)
+            if ((g=="Female"||g=="-----")&&(h=="Black"||h=="-----")&&(a=="American"||a=="-----")&&(e=="Grey"||e=="-----")&&(ho=="Art"||ho=="-----")&&(v=="Car"||v=="-----")){
+                result+="Jeannine Franchet<br>"; 
+                count++; 
+                last="Jeannine Franchet"; 
+                img="Assets/jeannine-franchet.png";
+            }
+
+            if ((g=="Female"||g=="-----")&&(h=="Blonde"||h=="-----")&&(a=="American"||a=="-----")&&(e=="Blue"||e=="-----")&&(ho=="Art"||ho=="-----")&&(v=="Underage"||v=="-----")){
+                result+="Olivie Leroux<br>"; 
+                count++; 
+                last="Olivie Leroux"; 
+                img="Assets/olivie-leroux.png";
+            }
+
+            if ((g=="Male"||g=="-----")&&(h=="Brown"||h=="-----")&&(a=="French"||a=="-----")&&(e=="Grey"||e=="-----")&&(ho=="Reading"||ho=="-----")&&(v=="Underage"||v=="-----")){
+                result+="Stephane Bisson<br>"; 
+                count++; 
+                last="Stephane Bisson"; 
+                img="Assets/stephane-bisson.png";
+            }
+
+            if ((g=="Male"||g=="-----")&&(h=="Black"||h=="-----")&&(a=="French"||a=="-----")&&(e=="Brown"||e=="-----")&&(ho=="Cooking"||ho=="-----")&&(v=="Motorcycle"||v=="-----")){
+                result+="Fadi Asfour<br>"; 
+                count++; 
+                last="Fadi Asfour"; 
+                img="Assets/fadi-asfour.png";
+            }
+
+            if ((g=="Female"||g=="-----")&&(h=="Blonde"||h=="-----")&&(a=="British"||a=="-----")&&(e=="Brown"||e=="-----")&&(ho=="Reading"||ho=="-----")&&(v=="Car"||v=="-----")){
+                result+="Helen Asmare<br>"; 
+                count++; 
+                last="Helen Asmare"; 
+                img="Assets/helen-asmare.png";
+            }
+
+            if ((g=="Female"||g=="-----")&&(h=="Black"||h=="-----")&&(a=="American"||a=="-----")&&(e=="Grey"||e=="-----")&&(ho=="Reading"||ho=="-----")&&(v=="Car"||v=="-----")){
+                result+="Wenny Gallagher<br>"; 
+                count++; 
+                last="Wenny Gallagher"; 
+                img="Assets/wenny-gallagher.png";
+            }
+
+            if ((g=="Male"||g=="-----")&&(h=="Brown"||h=="-----")&&(a=="British"||a=="-----")&&(e=="Brown"||e=="-----")&&(ho=="Cooking"||ho=="-----")&&(v=="Motorcycle"||v=="-----")){
+                result+="Damian Robertson<br>"; 
+                count++; 
+                last="Damian Robertson"; 
+                img="Assets/damian-robertson.png";
+            }
+
+            if ((g=="Female"||g=="-----")&&(h=="Black"||h=="-----")&&(a=="American"||a=="-----")&&(e=="Grey"||e=="-----")&&(ho=="Reading"||ho=="-----")&&(v=="Underage"||v=="-----")){
+                result+="Eleni Salas<br>"; 
+                count++; 
+                last="Eleni Salas"; 
+                img="Assets/eleni-salas.png";
+            }
+
+            if ((g=="Male"||g=="-----")&&(h=="Blonde"||h=="-----")&&(a=="French"||a=="-----")&&(e=="Blue"||e=="-----")&&(ho=="Cooking"||ho=="-----")&&(v=="Motorcycle"||v=="-----")){
+                result+="Marco DeLuca<br>"; 
+                count++; 
+                last="Marco DeLuca"; 
+                img="Assets/marco-deluca.png";
+            }
+
+            if ((g=="Female"||g=="-----")&&(h=="Blonde"||h=="-----")&&(a=="American"||a=="-----")&&(e=="Grey"||e=="-----")&&(ho=="Art"||ho=="-----")&&(v=="Car"||v=="-----")){
+                result+="Sofia Ramirez<br>"; 
+                count++;
+                last="Sofia Ramirez";
+                img="Assets/sofia-ramirez.png";
+            }
+
+            if ((g=="Male"||g=="-----")&&(h=="Brown"||h=="-----")&&(a=="British"||a=="-----")&&(e=="Brown"||e=="-----")&&(ho=="Reading"||ho=="-----")&&(v=="Underage"||v=="-----")){
+                result+="Tariq Al-Mansur<br>"; 
+                count++; 
+                last="Tariq Al-Mansur"; 
+                img="Assets/tariq-al-mansur.png";
+            }
+
+            let image = document.getElementById("suspect-img");
+
+            if (count==0){
+                document.getElementById("result").innerHTML="No suspects";
+                image.style.display = "none";
+                warrant.style.display = "none";
+            }
+            else if (count==12){
+                document.getElementById("result").innerHTML="Pick clues";
+                image.style.display = "none";
+                warrant.style.display = "none";
+            }
+            else if (count==1){
+                warrant.innerHTML="You now have a warrant to arrest:"
+                document.getElementById("result").innerHTML="Final suspect:<br>"+last;
+                image.src = img;
+                image.style.display = "block";
+                warrant.style.display = "block";
+
+                if (last=="Louka Casimir"){
+                    window.location.href="right.html";
+                }
+            }
+            else{
+                document.getElementById("result").innerHTML="You have "+count+" suspects:<br>"+result;
+                image.style.display = "none";
+                warrant.style.display = "none";
+            }
+        };
+    </script>
+</body>
+</html>

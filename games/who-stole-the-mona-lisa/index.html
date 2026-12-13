@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <title>Start</title>
+    <link rel="icon" type="image/x-icon" href="Assets/logo.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Pixelify Sans">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Orbitron">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Play">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body class="start-page">
+
+    <div class="premise-box" id="loginBox">
+        <h1>Agent Identification Required</h1>
+
+        <div class="agent-box">
+            <input type="text" id="agentName" placeholder="Enter Agent Name">
+            <button onclick="startMission()">Confirm Identity</button>
+            <h3 id="welcomeMessage"></h3>
+        </div>
+    </div>
+
+    <!-- Mission Brief (Hidden at First) -->
+    <div class="premise-box" id="missionBox">
+        <h1>Mission Brief</h1>
+        <p>
+            The Mona Lisa was stolen again from the Louvre Museum. On the so-called ‘impenetrable‘ glass case, there had been no fingerprints at all. There was no hole in the roof, no lead to the thief except that it was done after hours, meaning that it was one of the staff. The thief is not yet known, but has been seen by multiple witnesses who will give you information to help you find the thief by Friday. A male suspect was seen. Use the clues given by witnesses to find the thief. Good Luck!
+        </p>
+
+        <a href="paris.html">
+            <button class="start-button">
+                BEGIN INVESTIGATION
+            </button>
+        </a>
+    </div>
+    <script>
+        function startMission() {
+            let name = document.getElementById("agentName").value;
+            let welcome = document.getElementById("welcomeMessage");
+            let missionBox = document.getElementById("missionBox");
+
+            if (name.trim() !== "") {
+                
+                // reset when game restarts
+                localStorage.hours = 120; 
+                localStorage.day = 0;
+                localStorage.dayHours = 24;
+
+                welcome.innerHTML = "<span class='access'>ACCESS GRANTED</span><br>Welcome Agent " + name + "!";
+                welcome.style.display = "block";
+
+                setTimeout(function() {
+                    document.getElementById("loginBox").style.display = "none";
+                    missionBox.style.display = "block";
+                }, 1500);
+
+            } else {
+                welcome.innerHTML = "<span class='denied'>ACCESS DENIED</span>";
+                welcome.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>

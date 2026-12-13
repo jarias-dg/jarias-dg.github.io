@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta name="robots" content="noindex">
+        <link rel="icon" type="image/x-icon" href="Assets/logo.png">
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Pixelify Sans">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Orbitron">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Play">
+        <title>Where in the World is the Mona Lisa</title>
+    </head>
+    <body class="map-page">
+        <div class="everything">
+            <header class="index">
+                <h1>Where Would You Like to Travel?</h1>
+            </header>
+            
+            <div class="map-container">
+                <img src="Assets/map5.png" usemap="#image-map">
+
+                <map name="image-map">
+                    <area target="_self" alt="Lisbon, Portugal" title="Lisbon, Portugal" href="lisbon.html" coords="75,246,10" shape="circle" onclick="useTime(20)">
+                    <area target="_self" alt="Dubai, UAE" title="Dubai, UAE" href="dubai.html" coords="523,368,9" shape="circle" onclick="useTime(20)">
+                    <area target="_self" alt="Istanbul, Türkiye" title="Istanbul, Türkiye" href="istanbul.html" coords="339,224,8" shape="circle" onclick="useTime(20)">
+                    <area target="_self" alt="Prague, Czech Republic" title="Prague, Czech Republic" href="prague.html" coords="236,151,8" shape="circle" onclick="useTime(20)">
+                </map>
+            </div>
+        </div>
+        <script src="time.js"></script>
+    </body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta name="robots" content="noindex">
+        <link rel="icon" type="image/x-icon" href="Assets/logo.png">
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Pixelify Sans">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Orbitron">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Play">
+        <title>Where in the World is the Mona Lisa</title>
+    </head>
+    <body class="map-page">
+        <div class="everything">
+            <header class="index">
+                <h1>Where Would You Like to Travel?</h1>
+            </header>
+            
+            <div class="map-container">
+                <img src="Assets/map4.png" alt="World Map" usemap="#image-map">
+                <map name="image-map">
+                    <area target="_self" alt="Beijing, China" title="Beijing, China" href="beijing.html" coords="152,35,9" shape="circle" onclick="useTime(40)">
+                    <area target="_self" alt="Bangkok, Thailand" title="Bangkok, Thailand" href="bangkok.html" coords="297,198,9" shape="circle" onclick="useTime(40)">
+                    <area target="_self" alt="Sydney, Australia" title="Sydney, Australia" href="sydney.html" coords="549,437,9" shape="circle" onclick="useTime(40)">
+                    <area target="_self" alt="Tokyo, Japan" title="Tokyo, Japan" href="tokyo.html" coords="459,53,9" shape="circle" onclick="useTime(40)">
+                    <area target="_self" alt="Seoul, South Korea" title="Seoul, South Korea" href="seoul.html" coords="404,39,9" shape="circle" onclick="useTime(40)">
+                </map>
+            </div>
+        </div>
+        <script src="time.js"></script>
+    </body>
+</html>
