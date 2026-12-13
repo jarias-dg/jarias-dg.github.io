@@ -4,6 +4,11 @@ const g = (folder, list) => list.map(x => Array.isArray(x) ? [`images/${folder}/
 const work = (title, category, image, text, role, gallery) =>
   ({ title, category, image: `images/${image}.webp`, info: [["The work", text], ["My role", role]], gallery });
 const video = (youtube, label) => ({ youtube, label });
+const spotify = (show, label) => ({ spotify: show, label });
+const note = text => ({ note: text });
+const game = (folder, title, category, text) => ({ title, category, image: `images/games/${folder}-card.webp`,
+  info: [["The game", text], ["Made by", "8th grade students, Advanced IT, learning JavaScript. Inspired by the DOS game <i>Where in the World is Carmen Sandiego?</i>"]],
+  gallery: [{ play: folder, shot: `images/games/${folder}.webp`, label: title }] });
 const contest = "I designed this proposal and submitted it to a design contest on Designcontest.com.";
 
 const projects = [
@@ -67,6 +72,24 @@ const projects = [
     info: [["What I teach", "IT/ICT, Media &amp; Design and AP Cybersecurity."],
            ["Curriculum", "A Media &amp; Design curriculum covering graphic design, visual communication and media production."],
            ["Approach", "Project-based learning that connects the classroom with real-world applications, from students' first lines of HTML, CSS and JavaScript."]] },
+  work("Student newspapers", "Teaching", "news/card",
+    "Two-page A3 newspapers, bringing together stories written in earlier exercises on topics such as sensationalism and fact-checking.",
+    "Media &amp; Design teacher.",
+    [note("Classroom exercise: some stories are deliberately exaggerated or invented.")].concat(
+      g("news", [["worldeye-1", "The World Eye, page 1"], ["worldeye-2", "The World Eye, page 2"], ["cornfield-1", "Cornfield News, page 1"], ["cornfield-2", "Cornfield News, page 2"], ["conway-1", "The Conway Herald, page 1"], ["conway-2", "The Conway Herald, page 2"], ["daily-1", "The Daily News, page 1"], ["daily-2", "The Daily News, page 2"]]))),
+  work("Student advertising", "Teaching", "ads/card",
+    "Advertisements designed by students for well-known brands.",
+    "Media &amp; Design teacher.",
+    [note("Student coursework. Not commissioned by or affiliated with the brands shown.")].concat(
+      g("ads", ["mcdonalds", "carlsjr", "ryanair", "kfc", "burgerking", "khan"]), video("f9TF95ZEGq4", "Student video"))),
+  work("Student podcasts", "Teaching", "ads/podcast",
+    "Student-led podcasts from the 2025/2026 Media Studies program, on football culture, the ethics of AI and true crime.",
+    "Media &amp; Design teacher.",
+    [spotify("1VLQASDLAmTJ0fyexsGvJL", "GAAQ Media Studies Podcasts")]),
+  game("diamonds-of-deception", "Diamonds of Deception", "Games", "Paris, 1785: a priceless necklace is at the centre of a deception. Question witnesses and travel to find the culprit."),
+  game("who-stole-the-mona-lisa", "Who Stole the Mona Lisa?", "Games", "The painting has vanished from the Louvre. Follow witness clues from city to city and name the thief before time runs out."),
+  game("global-chase", "Global Chase", "Games", "Tutankhamun's golden mask has been stolen. Collect clues around the world and arrest the right suspect against the clock."),
+  game("la-femme-rouge", "La Femme Rouge", "Games", "A woman in red was seen leaving a museum in Cairo. Investigate city by city to track her down."),
   work("Muzeeo", "Proposals", "proposals/muzeeo-cover", "Logo proposal for Muzeeo.", contest,
     g("proposals", [1,2,3,4,5,6].map(n => `muzeeo-${n}`))),
   work("Elliot Nicks Real Estate", "Proposals", "proposals/elliot-cover", "Logo and business card proposal. Contact details are fictional, for the mockup.", contest,
@@ -93,6 +116,9 @@ function poster(i) {
 }
 const art = (p, i) => p.image ? `<img src="${p.image}" alt="${p.title}" loading="lazy">` : poster(i);
 function piece(p, item, n) {
+  if (item.note) return `<p class="note">${item.note}</p>`;
+  if (item.spotify) return `<figure><iframe class="spotify" src="https://open.spotify.com/embed/show/${item.spotify}" title="${item.label}" allow="encrypted-media; clipboard-write; fullscreen; picture-in-picture" loading="lazy"></iframe><figcaption>${item.label}. <a href="https://open.spotify.com/show/${item.spotify}" target="_blank" rel="noopener">Listen on Spotify</a></figcaption></figure>`;
+  if (item.play) return `<figure><img src="${item.shot}" alt="${item.label}, screenshot"><p class="buttons"><a class="btn" href="games/${item.play}/index.html" target="_blank" rel="noopener">Play the game</a> <a class="btn alt" href="https://github.com/jarias-dg/jarias-dg.github.io/tree/main/games/${item.play}" target="_blank" rel="noopener">View the code</a></p><figcaption>Best played on a computer.</figcaption></figure>`;
   if (item.youtube) return `<figure><iframe src="https://www.youtube-nocookie.com/embed/${item.youtube}" title="${item.label}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption>${item.label}. <a href="https://youtu.be/${item.youtube}" target="_blank" rel="noopener">Watch on YouTube</a></figcaption></figure>`;
   const [src, caption] = [].concat(item);
   return `<figure><img src="${src}" alt="${caption || `${p.title}, piece ${n + 1}`}" loading="lazy">${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;

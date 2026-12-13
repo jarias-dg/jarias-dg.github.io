@@ -41,7 +41,7 @@ dialog{margin:auto;width:min(900px,94vw);max-height:90vh;border:3px solid var(--
 dialog::backdrop{background:rgba(20,53,59,.85)}
 .close{float:right;margin-bottom:1rem;position:sticky;top:0;z-index:2}
 .p-art{clear:both}.p-art img,.p-art svg{display:block;width:100%;max-height:65vh;object-fit:contain}
-.p-body h3{font-size:3.5rem;margin:1.2rem 0}
+.p-body h3{font-size:clamp(2.4rem,11vw,3.5rem);margin:1.2rem 0;overflow-wrap:anywhere}
 dt{font-weight:600}dd{margin-bottom:.9rem;max-width:65ch}
 @media(max-width:800px){
 .hero,.about{grid-template-columns:minmax(0,1fr)}h1{font-size:19vw}
@@ -70,3 +70,12 @@ html{scroll-padding-top:4.2rem}
 nav{gap:1.5rem}nav a{padding:.25rem 0}
 html{scroll-padding-top:5.5rem}}
 @media(max-width:359px){html{scroll-padding-top:7.1rem}}
+
+/* student work */
+.gallery .note{grid-column:1/-1;margin:0;font-weight:600}
+.gallery iframe.spotify{aspect-ratio:auto;height:352px;border:0}
+.gallery figure:has(iframe.spotify),.gallery figure:has(.buttons){grid-column:1/-1}
+.buttons{display:flex;flex-wrap:wrap;gap:.8rem;margin:1rem 0 .4rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;background:var(--orange);color:var(--ink);font-weight:600;text-decoration:none;border:2px solid var(--orange)}
+.btn.alt{background:transparent;color:inherit;border-color:currentColor}
+.btn:hover{transform:scale(1.04)}
