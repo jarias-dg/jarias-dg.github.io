@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="gamestyling.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Press Start 2P">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bitcount Single">
+    <title>Where in the World is La Femme Rouge?</title>
+</head>
+<body id="hongkongbody">
+    <ul>
+        <li><a href="acme.html" target="_blank">ACME</a></li>
+        <li><a href="aboutus.html" target="_blank">About Us</a></li>
+        <li><a href="dossier.html" target="_blank">Dossiers</a></li>
+        <li><a href="credits.html" target="_blank">Credits</a></li>
+    </ul>
+
+    <div id="hongkonggrid">
+        <div id="hongkongtimebox">Hong Kong<br><br> MONDAY , <span id="clock">11:00 PM</span></div>
+        <div id="hongkongimgbox"> 
+            <img src="hongkong.png">   
+        </div>
+        <div id="hongkongtextbox"> 
+            <br> 
+            Hong Kong is a special administrative region of China. Situated on China's southern coast just south of Shenzhen, it consists of Hong Kong Island, Kowloon, and the New Territories. With 7.5 million residents in a 1,114-square-kilometre (430 sq mi) territory, Hong Kong is the fourth-most densely populated region in the world. Hong Kong was established as a colony of the British Empire after the Qing dynasty ceded Hong Kong Island in 1841–1842 as a result of losing the First Opium War.
+        </div>
+        <div id="hongkongbuttonsbox">
+            <a href="traveltwo.html">
+                <button id="hongkongtravelbtn" target="_blank">TRAVEL</button>  
+            </a>
+            <a href="maptwo.html">
+                <button id="hongkongmapbtn">MAP</button>  
+            </a>
+            <a href="hongkonginvestigate.html" target="_blank">
+                <button id="hongkonginvestigatebtn">INVESTIGATE</button>  
+            </a>
+            <a href="computer.html" target="_blank">
+                <button id="hongkongcompbtn">COMPUTER</button> 
+            </a>   
+        </div>
+
+            <div class="gameoverpopupthingy">
+                <div class="popupcontent">
+                    <h2>Game Over! You lose!</h2>
+                    <a href="fakeend.html">
+                        <button onclick="goToEnd()">Go to End Page</button>
+                    </a>
+                </div>
+            </div>
+
+        <script>
+            let hours = 11;
+            let minutes = 0;
+            let seconds = 0;
+
+            function clockTimer(){
+                seconds = seconds +1;
+
+                if (seconds == 60) {
+                    seconds = 0, minutes = minutes+1;
+                }
+
+                if (minutes == 60) {
+                    minutes = 0, hours = hours+1;
+                }
+
+                if (hours == 24) 
+                {hours = 0;
+
+                }
+
+                let period = "PM"
+                if (hours >= 12) {
+                    period = "AM";
+                }
+
+                let displayHoursThing = hours;
+                if (hours == 0) {
+                    displayHoursThing = 12;
+                }
+
+                if (hours > 12) {
+                    displayHoursThing = hours-12;
+                }
+
+                let displayMinsThing = minutes;
+                if (minutes < 10) {
+                    displayMinsThing = "0" + minutes;
+                }
+
+                let displaySecsThing = seconds;
+                if (seconds < 10) {
+                    displaySecsThing = "0" + seconds;
+                }
+
+                document.getElementById("clock").textContent = displayHoursThing + ":" + displayMinsThing + ":" + displaySecsThing + " " + period;
+            
+                function checkTheTime(){
+                    if (day === 3 && hour >= 17){
+                        document.getElementsByClassName(gameoverpopupthingy);
+                    }
+                }
+            }
+
+        setInterval(clockTimer, 1000);
+    </script>
+</body>
+</html> 

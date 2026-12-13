@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="gamestyling.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Press Start 2P">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bitcount Single">
+    <title>Where in the World is La Femme Rouge?</title>
+</head>
+<body id="tokyobody">
+    <ul>
+        <li><a href="acme.html" target="_blank">ACME</a></li>
+        <li><a href="aboutus.html" target="_blank">About Us</a></li>
+        <li><a href="dossier.html" target="_blank">Dossiers</a></li>
+        <li><a href="credits.html" target="_blank">Credits</a></li>
+    </ul>
+
+    <div id="tokyogrid">
+        <div id="tokyotimebox">Tokyo<br><br>TOKYO, 6:20 AM</div>
+        <div id="tokyoimgbox"> 
+            <img src="tokyo.png">   
+        </div>
+        <div id="tokyotextbox"> 
+            <br> 
+            Tokyo, officially the Tokyo Metropolis, is the capital and the most populous city of Japan. With a population of over 14 million in the city proper in 2023, it is one of the most populous urban areas in the world. The Greater Tokyo Area, which includes Tokyo and parts of six neighboring prefectures, is the most populous metropolitan area in the world, with 41 million residents as of 2024. Lying at the head of Tokyo Bay, Tokyo is part of the Kantō region, on the central coast of Honshu, Japan's largest island.
+        </div>
+        <div id="tokyobuttonsbox">
+            <a href="travelthree.html">
+                <button id="tokyotravelbtn" target="_blank">TRAVEL</button>  
+            </a>
+            <a href="mapthree.html">
+                <button id="tokyomapbtn">MAP</button> 
+            </a> 
+            <a href="tokyoinvestigate.html" target="_blank">
+                <button id="tokyoinvestigatebtn">INVESTIGATE</button>  
+            </a>
+            <a href="computer.html" target="_blank">
+                <button id="tokyocompbtn">COMPUTER</button>
+            </a>    
+        </div>
+
+            <div class="gameoverpopupthingy">
+                <div class="popupcontent">
+                    <h2>Game Over! You lose!</h2>
+                    <a href="fakeend.html">
+                        <button onclick="goToEnd()">Go to End Page</button>
+                    </a>
+                </div>
+            </div>
+
+        <script>
+            let hours = 6;
+            let minutes = 20;
+            let seconds = 0;
+
+            function clockTimer(){
+                seconds = seconds +1;
+
+                if (seconds == 60) {
+                    seconds = 0, minutes = minutes+1;
+                }
+
+                if (minutes == 60) {
+                    minutes = 0, hours = hours+1;
+                }
+
+                if (hours == 24) 
+                {hours = 0;
+
+                }
+
+                let period = "AM"
+                if (hours >= 12) {
+                    period = "PM";
+                }
+
+                let displayHoursThing = hours;
+                if (hours == 0) {
+                    displayHoursThing = 12;
+                }
+
+                if (hours > 12) {
+                    displayHoursThing = hours-12;
+                }
+
+                let displayMinsThing = minutes;
+                if (minutes < 10) {
+                    displayMinsThing = "0" + minutes;
+                }
+
+                let displaySecsThing = seconds;
+                if (seconds < 10) {
+                    displaySecsThing = "0" + seconds;
+                }
+
+                document.getElementById("clock").textContent = displayHoursThing + ":" + displayMinsThing + ":" + displaySecsThing + " " + period;
+            
+                function checkTheTime(){
+                    if (day === 3 && hour >= 17){
+                        document.getElementsByClassName(gameoverpopupthingy);
+                    }
+                }
+            }
+
+        setInterval(clockTimer, 1000);
+    </script>
+</body>
+</html> 

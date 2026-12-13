@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="gamestyling.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Press Start 2P">
+    <title>Where is the World is La Femme Rouge?</title>
+</head>
+<body id="introBody">
+    <ul>
+        <li><a href="acme.html" target="_blank">ACME</a></li>
+        <li><a href="aboutus.html" target="_blank">About Us</a></li>
+        <li><a href="dossier.html" target="_blank">Dossiers</a></li>
+        <li><a href="credits.html" target="_blank">Credits</a></li>
+    </ul>
+        
+    <div class="introcontainer">
+        Detective at keyboard, please identify yourself:
+
+        <br>
+        <br>
+
+        <form>
+            <label>You have been identified,</label>
+            <input type="text" id="nameOfPlayer">
+        </form>
+
+        <br>
+        <br>
+
+        Your current rank is Rookie.
+
+        <br>
+        <br>
+
+        ***FLASH***
+
+        <br>
+        <br>
+
+        Earlier today, Tutankhamun’s Golden Mask was stolen from The Grand Egyptian Museum in Cairo. 
+
+        <br>
+        <br>
+              
+        There were no alarms, no forced entry, and almost no evidence left behind.
+
+        <br>
+        <br>
+                
+        Security cameras captured only a brief image of the suspect. A woman dressed in red was seen leaving the gallery moments before the theft was discovered.
+
+        <br>
+        <br>
+                
+        But during further investigation, analysts noticed something unusual in the footage.
+
+        <br>
+        <br>
+                
+        Just minutes before the mask disappeared, the suspect was seen speaking with a visitor inside the exhibit hall.
+
+        <br>
+        <br>
+               
+        That visitor was you.
+
+        <br>
+        <br>
+                
+        At first, it looked like an ordinary interaction. But after reviewing the footage again, investigators believe the moment may not have been accidental.
+
+        <br>
+        <br>
+                
+        ACME believes this connection could be the key to tracking her movements and understanding her trail.
+
+        <br>
+        <br>
+                
+        You are the last known person to have spoken to the suspect before she vanished.
+
+        <br>
+        <br>
+                
+        The suspect is now internationally known as La Femme Rouge, a thief who moves quickly, and leaves very little behind.
+
+        <br>
+        <br>
+                
+        Your mission: follow her path across the world, gather clues from witnesses, and identify the criminal before it’s too late.
+
+        <br>
+        <br>
+
+        You have until Wednesday, 11 P.M. to apprehend the thief. 
+
+        <br>
+        <br>
+                
+        Good luck <span id="displayName">Detective</span>.
+
+        <div id="startbtndiv">
+            <a href="cairo.html">
+                <button type="button" class="startbtn">START</button>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        const input = document.getElementById("nameOfPlayer");
+        const displayThing = document.getElementById("displayName");
+
+        input.addEventListener("input", function(){
+            displayThing.textContent = input.value;
+        });
+    </script>
+</body> 
+</html> 

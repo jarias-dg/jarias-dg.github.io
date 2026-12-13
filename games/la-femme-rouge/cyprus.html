@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="gamestyling.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Press Start 2P">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bitcount Single">
+    <title>Where in the World is La Femme Rouge?</title>
+</head>
+<body id="cyprusbody">
+    <ul>
+        <li><a href="acme.html" target="_blank">ACME</a></li>
+        <li><a href="aboutus.html" target="_blank">About Us</a></li>
+        <li><a href="dossier.html" target="_blank">Dossiers</a></li>
+        <li><a href="credits.html" target="_blank">Credits</a></li>
+    </ul>
+
+    <div id="cyprusgrid">
+        <div id="cyprustimebox">Paphos<br><br>MONDAY,<span id="clock">6:40 PM</span></div>
+        <div id="cyprusimgbox"> 
+            <img src="cyprus.png">   
+        </div>
+        <div id="cyprustextbox"> 
+            <br> 
+            Cyprus, officially the Republic of Cyprus,[g] is an island country in the eastern Mediterranean Sea, located off the coast of the Levant in West Asia. Cyprus’ capital and largest municipality is Nicosia.[9] The northeast portion of the island is occupied by Turkey, which is separated from the Republic of Cyprus by the United Nations Buffer Zone. In the south of the island of Cyprus are the British sovereign military bases of Akrotiri and Dhekelia. The island is the third largest and third most populous in the Mediterranean, after Sicily and Sardinia.
+        </div>
+        <div id="cyprusbuttonsbox">
+            <a href="travelthree.html">
+                <button id="cyprustravelbtn" target="_blank">TRAVEL</button>
+            </a>
+            <a href="mapthree.html">
+                <button id="cyprusmapbtn">MAP</button>  
+            </a>
+            <a href="paphosinvestigate.html" target="_blank">
+                <button id="cyprusinvestigatebtn">INVESTIGATE</button> 
+            </a>
+            <a href="computer.html" target="_blank">
+                <button id="cypruscompbtn">COMPUTER</button>    
+            </a>
+        </div>
+
+            <div class="gameoverpopupthingy">
+                <div class="popupcontent">
+                    <h2>Game Over! You lose!</h2>
+                    <a href="fakeend.html">
+                        <button onclick="goToEnd()">Go to End Page</button>
+                    </a>
+                </div>
+            </div>
+
+        <script>
+            let hours = 6;
+            let minutes = 40;
+            let seconds = 0;
+
+            function clockTimer(){
+                seconds = seconds +1;
+
+                if (seconds == 60) {
+                    seconds = 0, minutes = minutes+1;
+                }
+
+                if (minutes == 60) {
+                    minutes = 0, hours = hours+1;
+                }
+
+                if (hours == 24) 
+                {hours = 0;
+
+                }
+
+                let period = "PM"
+                if (hours >= 12) {
+                    period = "AM";
+                }
+
+                let displayHoursThing = hours;
+                if (hours == 0) {
+                    displayHoursThing = 12;
+                }
+
+                if (hours > 12) {
+                    displayHoursThing = hours-12;
+                }
+
+                let displayMinsThing = minutes;
+                if (minutes < 10) {
+                    displayMinsThing = "0" + minutes;
+                }
+
+                let displaySecsThing = seconds;
+                if (seconds < 10) {
+                    displaySecsThing = "0" + seconds;
+                }
+
+                document.getElementById("clock").textContent = displayHoursThing + ":" + displayMinsThing + ":" + displaySecsThing + " " + period;
+            
+                function checkTheTime(){
+                    if (day === 3 && hour >= 17){
+                        document.getElementsByClassName(gameoverpopupthingy);
+                    }
+                }
+            }
+
+        setInterval(clockTimer, 1000);
+    </script>
+</body>
+</html> 

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="gamestyling.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Press Start 2P">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bitcount Single">
+    <title>Where in the World is La Femme Rouge?</title>
+</head>
+<body id="marrakeshbody">
+    <ul>
+        <li><a href="acme.html" target="_blank">ACME</a></li>
+        <li><a href="aboutus.html" target="_blank">About Us</a></li>
+        <li><a href="dossier.html" target="_blank">Dossiers</a></li>
+        <li><a href="credits.html" target="_blank">Credits</a></li>
+    </ul>
+
+    <div id="marrakeshgrid">
+        <div id="marrakeshtimebox">Marrakesh<br><br>TUESDAY, <span id="clock">9:00 AM</span></div>
+        <div id="marrakeshimgbox"> 
+            <img src="marrakesh.png">   
+        </div>
+        <div id="marrakeshtextbox"> 
+            <br> 
+            Marrakech is the fourth-largest city in Morocco. It is one of the four imperial cities of Morocco and is the capital of the Marrakesh-Safi region. The city lies west of the foothills of the Atlas Mountains. The city was founded circa 1070 by Abu Bakr ibn Umar as the capital of the Almoravid dynasty. The Almoravids established the first major structures in the city and shaped its layout for centuries to come. There are about 1.1 million people living there.
+        </div>
+        <div id="marrakeshbuttonsbox">
+            <a href="travelone.html">
+                <button id="marrakeshtravelbtn" target="_blank">TRAVEL</button> 
+            </a>
+            <a href="mapone.html">
+                <button id="marrakeshmapbtn">MAP</button>  
+            </a>
+            <a href="marrakeshinvestigate.html" target="_blank">
+                <button id="marrakeshinvestigatebtn">INVESTIGATE</button>  
+            </a>
+            <a href="computer.html" target="_blank">
+                <button id="marrakeshcompbtn">COMPUTER</button>    
+            </a>
+        </div>
+
+            <div class="gameoverpopupthingy">
+                <div class="popupcontent">
+                    <h2>Game Over! You lose!</h2>
+                    <a href="fakeend.html">
+                        <button onclick="goToEnd()">Go to End Page</button>
+                    </a>
+                </div>
+            </div>
+        
+        <script>
+            let hours = 9;
+            let minutes = 0;
+            let seconds = 0;
+
+            function clockTimer(){
+                seconds = seconds +1;
+
+                if (seconds == 60) {
+                    seconds = 0, minutes = minutes+1;
+                }
+
+                if (minutes == 60) {
+                    minutes = 0, hours = hours+1;
+                }
+
+                if (hours == 24) 
+                {hours = 0;
+
+                }
+
+                let period = "AM"
+                if (hours >= 12) {
+                    period = "PM";
+                }
+
+                let displayHoursThing = hours;
+                if (hours == 0) {
+                    displayHoursThing = 12;
+                }
+
+                if (hours > 12) {
+                    displayHoursThing = hours-12;
+                }
+
+                let displayMinsThing = minutes;
+                if (minutes < 10) {
+                    displayMinsThing = "0" + minutes;
+                }
+
+                let displaySecsThing = seconds;
+                if (seconds < 10) {
+                    displaySecsThing = "0" + seconds;
+                }
+
+                document.getElementById("clock").textContent = displayHoursThing + ":" + displayMinsThing + ":" + displaySecsThing + " " + period;
+                
+                function checkTheTime(){
+                    if (day === 3 && hour >= 17){
+                        document.getElementsByClassName(gameoverpopupthingy);
+                    }
+                }
+            }
+
+        setInterval(clockTimer, 1000);
+    </script>
+</body>
+</html> 

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="gamestyling.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Press Start 2P">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bitcount Single">
+    <title>Where in the World is La Femme Rouge?</title>
+</head>
+<body id="newyorkbody">
+    <ul>
+        <li><a href="acme.html" target="_blank">ACME</a></li>
+        <li><a href="aboutus.html" target="_blank">About Us</a></li>
+        <li><a href="dossier.html" target="_blank">Dossiers</a></li>
+        <li><a href="credits.html" target="_blank">Credits</a></li>
+    </ul>
+
+    <div id="newyorkgrid">
+        <div id="newyorktimebox">New York<br><br>TUESDAY,<br><span id="clock">8:00 PM</span></div>
+        <div id="newyorkimgbox"> 
+            <img src="newyork.png">   
+        </div>
+        <div id="newyorktextbox"> 
+            <br> 
+            New York, often called New York City (NYC), is the most populous city in the United States. It is located at the southern tip of New York State on New York Harbor, one of the world's largest natural harbors. The city comprises five boroughs, each coextensive with its respective county. It is the geographical and demographic center of both the Northeast megalopolis and the New York metropolitan area, the largest metropolitan area in the United States by both population and urban area.
+        </div>
+        <div id="newyorkbuttonsbox">
+            <a href="travelfour.html">
+                <button id="newyorktravelbtn" target="_blank">TRAVEL</button>
+            </a> 
+            <a href="mapfour.html">
+                <button id="newyorkmapbtn">MAP</button>  
+            </a>
+            <a href="nycinvestigate.html" target="_blank">
+                <button id="newyorkinvestigatebtn">INVESTIGATE</button>  
+            </a>
+            <a href="computer.html" target="_blank">
+                <button id="newyorkcompbtn">COMPUTER</button> 
+            </a>   
+        </div>
+
+            <div class="gameoverpopupthingy">
+                <div class="popupcontent">
+                    <h2>Game Over! You lose!</h2>
+                    <a href="fakeend.html">
+                        <button onclick="goToEnd()">Go to End Page</button>
+                    </a>
+                </div>
+            </div>
+
+        <script>
+            let hours = 8;
+            let minutes = 0;
+            let seconds = 0;
+            let timerInterval;
+
+            function clockTimer(){
+                seconds = seconds +1;
+
+                if (seconds == 60) {
+                    seconds = 0;
+                    minutes = minutes+1;
+                }
+
+                if (minutes == 60) {
+                    minutes = 0;
+                    hours = hours+1;
+                }
+
+                if (hours == 24) {
+                    hours = 0;
+                }
+
+                if (hours == 23){
+                    clearInterval(timerInterval);
+                    setTimeout(function() {
+                        window.location.href = "end.html";
+                    }, 3000);
+                    return;
+                }
+
+                let period = "PM"
+                if (hours >= 12) {
+                    period = "AM";
+                }
+
+                let displayHoursThing = hours;
+                if (hours == 0) {
+                    displayHoursThing = 12;
+                }
+
+                if (hours > 12) {
+                    displayHoursThing = hours-12;
+                }
+
+                let displayMinsThing = minutes;
+                if (minutes < 10) {
+                    displayMinsThing = "0" + minutes;
+                }
+
+                let displaySecsThing = seconds;
+                if (seconds < 10) {
+                    displaySecsThing = "0" + seconds;
+                }
+
+                document.getElementById("clock").textContent = displayHoursThing + ":" + displayMinsThing + ":" + displaySecsThing + " " + period;
+            
+                function checkTheTime(){
+                    if (day === 3 && hour >= 17){
+                        document.getElementsByClassName(gameoverpopupthingy);
+                    }
+                }
+            }
+
+        setInterval(clockTimer, 1000);
+    </script>
+</body>
+</html> 

@@ -1,0 +1,4585 @@
+/*---MAIN.HTML---*/
+#mainBody {
+    background-image: url('https://i.pinimg.com/originals/1b/3c/58/1b3c5821c4ef798f196b30cc3eb46ac2.gif');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0px;
+    padding: 0px;
+}
+
+.maincontainer{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 10px;
+}
+
+.heading{
+    background-image: url('https://i.pinimg.com/originals/5e/d4/04/5ed404b97ad95cae88a20b322faf2761.gif');
+    margin-top: 110px;
+}
+
+.mainheading{
+    font-family: "Press Start 2P";
+    color: #ebf1f3;
+    text-align: center;
+    font-size: 50px;
+}
+
+.mainheadingtwo{
+    font-family: "Press Start 2P";
+    color: #ff0066;
+    text-align: center;
+    font-size: 50px;
+}
+
+#quotething{
+    font-family: "Press Start 2P";
+    color: #ffffff;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 70px;
+}
+
+.startmissionbtn{
+    font-family: "Press Start 2P";
+    font-size: 40px;
+    color: white;
+    background-color: rgb(241, 4, 115);
+    cursor: pointer;
+    border: 5px #3e0114 solid;
+    margin-top: 50px;
+}
+
+#btn{
+    justify-content: center;
+    text-align: center;
+}
+
+.startmissionbtn:hover{
+    background-color: hsl(341, 100%, 26%);
+    font-size: 35px;
+}
+
+@media only screen and (max-width: 700px){
+  .mainheading{
+    font-size: 35px;
+    margin-top: 0px;
+  }
+
+  .mainheadingtwo{
+    font-size: 30px;
+  }
+
+  #quotething{
+    font-size: 25px;
+    margin: 70px 0px 40px 0px;
+  }
+
+  .startmissionbtn{
+    font-size: 30px;
+  }
+
+  ul li a{
+    font-size: 17px;
+    width: 100px;
+    height: 100px;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  .mainheading{
+    font-size: 55px;
+    margin-top: 0px;
+  }
+
+  .mainheadingtwo{
+    font-size: 45px;
+  }
+
+  #quotething{
+    font-size: 40px;
+    margin: 130px 0px 70px 0px;
+  }
+
+  .startmissionbtn{
+    font-size: 50px;
+  }
+
+  ul li a{
+    font-size: 35px;
+    width: 100%;
+    height: 150px;
+  }
+}
+
+/*NAV BAR*/
+ul{
+    list-style-type: none;
+    font-family: "Press Start 2P";
+    font-size: 23px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color:black;
+    height: 60px;
+}
+
+ul li{
+    float: left;
+    margin-top: 20px;
+}
+
+ul li a{
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul li a:hover{
+    background-color: rgba(255, 255, 255, 0.925);
+    color: black;
+}
+
+/*DOSSIER*/
+#dossierbody{
+    background-image: url('https://i.pinimg.com/originals/6f/dd/fd/6fddfd2902903f85b280d7378e1e926f.gif');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 10px;
+    margin: 70px 100px 0px 100px;
+    cursor: pointer;
+}
+
+details p{
+    font-family: "Press Start 2P";
+    font-size: 20px;
+    color: white;
+}
+
+.name{
+    color: #cbe1fa;
+    font-family: "Press Start 2P";
+    font-size: 20px;
+}
+
+.detailsbtn{
+    font-family: "Press Start 2P";
+    color: #cbe1fa;
+    font-size: 20px;
+}
+
+.detailsbtn:active{
+    font-family: "Press Start 2P";
+    color: #000000;
+}
+
+@media only screen and (max-width: 700px){
+  #dossierbody{
+    margin: 70px 40px 40px 40px;
+  }
+
+  details p{
+    font-size: 15px;
+    justify-content: justify;
+  }
+
+  .name{
+    font-size: 15px;
+  }
+
+  .detailsbtn{
+    font-size: 15px;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #dossierbody{
+    margin: 90px 30px 40px 100px;
+  }
+
+  details p{
+    font-size: 30px;
+    justify-content: justify;
+  }
+
+  .name{
+    font-size: 30px;
+  }
+
+  .detailsbtn{
+    font-size: 30px;
+  }
+}
+
+/*INTRO PAGE*/
+#introBody{
+    background-image: url('https://i.pinimg.com/originals/45/6b/e7/456be7a9d9c11a20631e358c622afb5e.gif');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.introcontainer{
+    font-family: "Press Start 2P";
+    font-size: 30px;
+    margin:100px;
+    color: white;
+    background-color: #000000;
+}
+
+.startbtn{
+    font-family: "Press Start 2P";
+    font-size: 40px;
+    color: white;
+    background-color: rgb(207, 99, 250);
+    cursor: pointer;
+    border: 5px #30014076 solid;
+    margin: 80px 400px;
+    justify-content: center;
+}
+
+.startbtn:hover{
+    background-color: #9500ff;
+    font-size: 35px;
+    border-color: #37005f;
+}
+
+@media only screen and (max-width: 700px){
+  #introBody{
+    text-align: center;
+    word-wrap: break-word;
+  }
+
+  .introcontainer{
+    font-size: 60px;
+    margin: 70px;
+    text-align: center;
+  }
+  
+  #startbtndiv{
+    justify-content: center;
+    margin: 50px auto;
+  }
+
+  .startbtn{
+    font-size: 25px;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  .introcontainer{
+    font-size: 60px;
+    margin: 70px;
+  }
+  
+  #startbtndiv{
+    justify-content: center;
+    margin: 50px auto;
+  }
+
+  .startbtn{
+      font-size: 70px;
+      justify-content: center;
+  }
+}
+
+/*CAIRO*/
+#cairobody{
+  background-image: url('https://i.pinimg.com/originals/0e/8b/d2/0e8bd2e9df9ffaf25676edbbdb3ac410.gif');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#cairogrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  padding: 5px;
+  height:600px;
+}
+
+#cairotimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color:#54EFEA;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 0px 10px;
+  font-family: "Press Start 2P";
+  padding: 35px 20px 35px 20px; 
+}
+
+#cairoimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height:400px;
+  text-align: center;
+  background-color: #EC00F0;
+  margin: 10px 0px 10px 10px;
+}
+
+#cairoimgbox img{
+  padding: 10px 15px 5px 15px;
+  width: 350px;
+  height: 370px;
+}
+
+#cairotextbox {
+  background-color:#600DB5;
+  color: white;
+  grid-column-start:2;
+  grid-column-end:4;
+  grid-row-start: 1;
+  grid-row-end: 3;
+  height:400px;
+  font-size:25px;
+  text-align: justify;
+  font-family: "Bitcount Single";
+  font-weight: bolder;
+  margin: 10px 5px 0px 10px;
+  padding: 0px 30px 25px 40px;
+}
+
+#cairobuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#1F004B;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#cairobuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#cairotravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#51CCDC;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#cairomapbtn {
+  width:180px;
+  height: 90px;
+  background-color:#51CCDC;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#cairoinvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#51CCDC;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#cairocompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#51CCDC;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #cairogrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #cairotimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #cairoimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #cairoimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #cairotextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #cairobuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #cairobuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #cairobody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #cairogrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #cairotimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #cairoimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #cairoimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #cairotextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #cairobuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #cairobuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #cairobody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*HONG KONG*/
+#hongkongbody{
+  background-image: url('https://i.pinimg.com/originals/aa/fc/b7/aafcb7aa37be8c3819cbc17855b2a8a3.gif');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#hongkonggrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  padding: 5px;
+  height:600px;
+}
+
+#hongkongtimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color:#F20775;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 0px 10px;
+  font-family: "Press Start 2P";
+  padding: 35px 20px 35px 20px; 
+}
+
+#hongkongimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height:400px;
+  text-align: center;
+  background-color: #BE5FD9;
+  margin: 10px 0px 10px 10px;
+}
+
+#hongkongimgbox img{
+    padding: 20px 15px 0px 15px;
+    width: 350px;
+    height: 370px;
+}
+
+#hongkongtextbox {
+    background-color:#0367A6;
+    color: white;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#hongkongbuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#730220 ;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#hongkongbuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#hongkongtravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#04D9D9;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#hongkongmapbtn {
+  width:180px;
+  height: 90px;
+  background-color:#04D9D9;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#hongkonginvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#04D9D9;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#hongkongcompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#04D9D9;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #hongkonggrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #hongkongtimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #hongkongimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #hongkongimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #hongkongtextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #hongkongbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #hongkongbuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #hongkongbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #hongkonggrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #hongkongtimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #hongkongimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #hongkongimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #hongkongtextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #hongkongbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #hongkongbuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #hongkongbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*TOKYO*/
+#tokyogrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  background-image: url('https://i.pinimg.com/originals/0e/8b/d2/0e8bd2e9df9ffaf25676edbbdb3ac410.gif');
+  padding: 5px;
+  height:600px;
+}
+
+#tokyotimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color:#025373;
+  color: white;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 0px 10px;
+  font-family: "Press Start 2P";
+  padding: 35px 20px 35px 20px; 
+}
+
+#tokyoimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height:400px;
+  text-align: center;
+  background-color: #05F2DB;
+  margin: 10px 0px 10px 10px;
+}
+
+#tokyoimgbox img{
+    padding: 20px 15px 0px 15px;
+    width: 350px;
+    height: 370px;
+}
+
+#tokyotextbox {
+    background-color:#D9048E;
+    color: white;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#tokyobuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#012326;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#tokyobuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#tokyotravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#F205CB;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#tokyomapbtn {
+  width:180px;
+  height: 90px;
+  background-color:#F205CB;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#tokyoinvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#F205CB;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#tokyocompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#F205CB;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #tokyogrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #tokyotimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #tokyoimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #tokyoimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #tokyotextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #tokyobuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #tokyobuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #tokyobody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #tokyogrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #tokyotimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #tokyoimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #tokyoimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #tokyotextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #tokyobuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #tokyobuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #tokyobody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*ISTANBUL*/
+#istanbulbody{
+  background-image: url('https://i.pinimg.com/originals/c0/68/71/c068718af642df631ebc99b209dbf502.gif');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#istanbulgrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  padding: 5px;
+  height:600px;
+}
+
+#istanbultimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color:#C8FF00;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 0px 10px;
+  font-family: "Press Start 2P";
+  padding: 35px 20px 35px 20px; 
+}
+
+#istanbulimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height:400px;
+  text-align: center;
+  background-color: #FF00E1;
+  margin: 10px 0px 10px 10px;
+}
+
+#istanbulimgbox img{
+    padding: 20px 15px 0px 15px;
+    width: 350px;
+    height: 370px;
+}
+
+#istanbultextbox {
+    background-color:#003CFF;
+    color: white;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#istanbulbuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#00FFEE;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#istanbulbuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#istanbultravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#000000;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#istanbulmapbtn {
+  width:180px;
+  height: 90px;
+  background-color:#000000;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#istanbulinvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#000000;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#istanbulcompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#000000;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #istanbulgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #istanbultimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #istanbulimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #istanbulimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #istanbultextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #istanbulbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #istanbulbuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #istanbulbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #istanbulgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #istanbultimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #istanbulimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #istanbulimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #istanbultextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #istanbulbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #istanbulbuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #istanbulbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*BARCELONA*/
+#barcelonabody{
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#barcelonagrid {
+  background-image: url('https://i.pinimg.com/originals/f4/11/8d/f4118d4bac6531dd254c8003b70e58bc.gif');
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  padding: 5px;
+  height:600px;
+}
+
+#barcelonatimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color:#21006F;
+  color: white;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 0px 10px;
+  font-family: "Press Start 2P";
+  padding: 35px 20px 35px 20px; 
+}
+
+#barcelonaimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height:400px;
+  text-align: center;
+  background-color: #FF911A;
+  margin: 5px 0px 10px 10px;
+}
+
+#barcelonaimgbox img{
+    padding: 15px 15px 10px 15px;
+    width: 350px;
+    height: 370px;
+}
+
+#barcelonatextbox {
+    background-color:#FE3218;
+    color: white;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#barcelonabuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#E100F5;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#barcelonabuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#barcelonatravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#450EFF;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#barcelonamapbtn {
+  width:180px;
+  height: 90px;
+  background-color:#450EFF;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#barcelonainvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#450EFF;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#barcelonacompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#450EFF;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #barcelonagrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #barcelonatimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #barcelonaimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #barcelonaimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #barcelonatextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #barcelonabuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #barcelonabuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #barcelonabody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #barcelonagrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #barcelonatimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #barcelonaimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #barcelonaimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #barcelonatextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #barcelonabuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #barcelonabuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #barcelonabody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*MOSCOW*/
+#moscowbody{
+  background-image: url('https://i.pinimg.com/originals/e2/1a/5b/e21a5b4d6d2f766d4ac40a6645c20bc5.gif');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#moscowgrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  padding: 5px;
+  height:600px;
+}
+
+#moscowtimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color:#8AFF00;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 0px 10px;
+  font-family: "Press Start 2P";
+  padding: 35px 20px 35px 20px; 
+}
+
+#moscowimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height:400px;
+  text-align: center;
+  background-color: #FF14BB;
+  margin: 10px 0px 10px 10px;
+}
+
+#moscowimgbox img{
+    padding: 20px 15px 0px 15px;
+    width: 360px;
+    height: 370px;
+}
+
+#moscowtextbox {
+    background-color:#C401DB;
+    color: white;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#moscowbuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#10FEE2;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#moscowbuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#moscowtravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#6715FF;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#moscowmapbtn {
+  width:180px;
+  height: 90px;
+  background-color:#6715FF;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#moscowinvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#6715FF;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#moscowcompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#6715FF;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #moscowgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #moscowtimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #moscowimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #moscowimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #moscowtextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #moscowbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #moscowbuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #moscowbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #moscowgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #moscowtimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #moscowimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #moscowimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #moscowtextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #moscowbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #moscowbuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #moscowbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*CAPE TOWN*/
+#capetownbody{
+  background-image: url('https://i.pinimg.com/originals/10/a7/05/10a70527fd77e844f2d80e7aa92edd12.gif');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#capetowngrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  padding: 5px;
+  height:600px;
+}
+
+#capetowntimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color:#FF124F;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 0px 10px;
+  font-family: "Press Start 2P";
+  padding: 35px 20px 35px 20px; 
+}
+
+#capetownimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height:400px;
+  text-align: center;
+  background-color: #FFF00A;
+  margin: 10px 0px 10px 10px;
+}
+
+#capetownimgbox img{
+    padding: 13px 15px 0px 15px;
+    width: 350px;
+    height: 370px;
+}
+
+#capetowntextbox {
+    background-color:#FE75FE;
+    color: black;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#capetownbuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#120458;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#capetownbuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#capetowntravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#7A04EB;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#capetownmapbtn {
+  width:180px;
+  height: 90px;
+  background-color:#7A04EB;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#capetowninvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#7A04EB;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#capetowncompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#7A04EB;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #capetowngrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #capetowntimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #capetownimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #capetownimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #capetowntextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #capetownbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #capetownbuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #capetownbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #capetowngrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #capetowntimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #capetownimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #capetownimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #capetowntextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #capetownbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #capetownbuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #capetownbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*BUENOS AIRES*/
+#buenosairesbody{
+  background-image: url('https://i.pinimg.com/originals/64/bd/c6/64bdc68ec09bf84ea099ee84a0faacbf.gif');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#buenosairesgrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  padding: 5px;
+  height:600px;
+}
+
+#buenosairestimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color:#030526;
+  color: white;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 0px 10px;
+  font-family: "Press Start 2P";
+  padding: 35px 20px 35px 20px; 
+}
+
+#buenosairesimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height:400px;
+  text-align: center;
+  background-color: #D629D9;
+  margin: 10px 0px 10px 10px;
+}
+
+#buenosairesimgbox img{
+    padding: 15px 15px 0px 15px;
+    width: 350px;
+    height: 370px;
+}
+
+#buenosairestextbox {
+    background-color:#8C237B;
+    color: white;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#buenosairesbuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#120458;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#buenosairesbuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#buenosairestravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#05F2DB;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#buenosairesmapbtn {
+  width:180px;
+  height: 90px;
+  background-color:#05F2DB;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#buenosairesinvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#05F2DB;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#buenosairescompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#05F2DB;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #buenosairesgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #buenosairestimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #buenosairesimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #buenosairesimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #buenosairestextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #buenosairesbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #buenosairesbuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #buenosairesbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #buenosairesgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #buenosairestimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #buenosairesimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #buenosairesimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #buenosairestextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #buenosairesbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #buenosairesbuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #buenosairesbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*AMSTERDAM*/
+#amsterdamgrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  background-image: url('https://i.pinimg.com/originals/7c/46/67/7c46677517bacfc893d84c1b4bf95da5.gif');
+  padding: 5px;
+  height:600px;
+}
+
+#amsterdamtimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color:#FF007F;
+  color: white;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 0px 10px;
+  font-family: "Press Start 2P";
+  padding: 35px 20px 35px 20px; 
+}
+
+#amsterdamimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height: 400px;
+  text-align: center;
+  background-color: #FF3C00;
+  margin: 10px 0px 10px 10px;
+}
+
+#amsterdamimgbox img{
+    padding: 15px 15px 5px 15px;
+    width: 350px;
+    height: 370px;
+}
+
+#amsterdamtextbox {
+    background-color:#008CFF;
+    color: white;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#amsterdambuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#9B00FF;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#amsterdambuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#amsterdamtravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#B8FF00;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#amsterdammapbtn {
+  width:180px;
+  height: 90px;
+  background-color:#B8FF00;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#amsterdaminvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#B8FF00;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#amsterdamcompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#B8FF00;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #amsterdamgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #amsterdamtimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #amsterdamimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #amsterdamimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #amsterdamtextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #amsterdambuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #amsterdambuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #amsterdambody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #amsterdamgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #buenosairestimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #amsterdamimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #amsterdamimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #amsterdamtextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #amsterdambuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #amsterdambuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #amsterdambody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*NEW YORK*/
+#newyorkbody{
+  background-image: url('https://i.pinimg.com/originals/64/bd/c6/64bdc68ec09bf84ea099ee84a0faacbf.gif');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#newyorkgrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  padding: 5px;
+  height:600px;
+}
+
+#newyorktimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color:#0AEAF1;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 0px 10px;
+  font-family: "Press Start 2P";
+  padding: 35px 20px 35px 20px; 
+}
+
+#newyorkimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height:400px;
+  text-align: center;
+  background-color: #FDEB27;
+  margin: 10px 0px 10px 10px;
+}
+
+#newyorkimgbox img{
+    padding: 20px 15px 0px 15px;
+    width: 350px;
+    height: 370px;
+}
+
+#newyorktextbox {
+    background-color:#F82032;
+    color: white;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#newyorkbuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#3227a7;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#newyorkbuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#newyorktravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#FC15EF;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#newyorkmapbtn {
+  width:180px;
+  height: 90px;
+  background-color:#FC15EF;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#newyorkinvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#FC15EF;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#newyorkcompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#FC15EF;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #newyorkgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #newyorktimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #newyorkimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #newyorkimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #newyorktextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #newyorkbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #newyorkbuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #newyorkbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #newyorkgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #newyorktimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #newyorkimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #newyorkimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #newyorktextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #newyorkbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #newyorkbuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #newyorkbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*BELGRADE*/
+#belgradebody{
+  background-image: url('https://i.pinimg.com/originals/2d/0c/98/2d0c981ad3c2a5e3142678a472212b80.gif');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#belgradegrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  padding: 5px;
+  height:600px;
+}
+
+#belgradetimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color:#2B0E66;
+  color: white;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 10px 10px;
+  font-family: "Press Start 2P";
+  padding: 30px 20px 35px 20px; 
+}
+
+#belgradeimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height:410px;
+  text-align: center;
+  background-color: #F500BD;
+  margin: 0px 0px 10px 10px;
+}
+
+#belgradeimgbox img{
+    padding: 20px 15px 0px 15px;
+    width: 350px;
+    height: 370px;
+}
+
+#belgradetextbox {
+    background-color:#00BE67;
+    color: white;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#belgradebuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#FF86C9;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#belgradebuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#belgradetravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#00A1D5;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#belgrademapbtn {
+  width:180px;
+  height: 90px;
+  background-color:#00A1D5;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#belgradeinvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#00A1D5;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#belgradecompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#00A1D5;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #belgradegrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #belgradeimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #belgradeimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #belgradeimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #belgradetextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #belgradebuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #belgradebuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #belgradebody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #belgradegrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #belgradetimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #belgradeimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #belgradeimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #belgradetextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #belgradebuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #belgradebuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #belgradebody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*CYPRUS*/
+#cyprusbody{
+  background-image: url('https://i.pinimg.com/originals/b9/61/7d/b9617d9d0ea784e7c565c2ea2b86d071.gif');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#cyprusgrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  padding: 5px;
+  height:600px;
+}
+
+#cyprustimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color: #FB4E0A;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 0px 10px;
+  font-family: "Press Start 2P";
+  padding: 35px 20px 35px 20px; 
+}
+
+#cyprusimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height:400px;
+  text-align: center;
+  background-color: #351759;
+  margin: 10px 0px 10px 10px;
+}
+
+#cyprusimgbox img{
+    padding: 20px 15px 0px 15px;
+    width: 350px;
+    height: 370px;
+}
+
+#cyprustextbox {
+    background-color:#10d3c9;
+    color: black;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#cyprusbuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#030207;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#cyprusbuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#cyprustravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#EB2655;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#cyprusmapbtn {
+  width:180px;
+  height: 90px;
+  background-color:#EB2655;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#cyprusinvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#EB2655;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#cypruscompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#EB2655;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #cyprusgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #cyprusimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #cyprusimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #cyprusimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #cyprustextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #cyprusbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #cyprusbuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #cyprusbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #cyprusgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #cyprustimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #cyprusimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #cyprusimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #cyprustextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #cyprusbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #cyprusbuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #cyprusbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*PORT MORESBY*/
+#portmoresbybody{
+  background-image: url('https://i.pinimg.com/originals/79/2b/10/792b1025839986cacdf382703a55d72c.gif');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#portmoresbygrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  padding: 5px;
+  height:600px;
+}
+
+#portmoresbytimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color: #03B2ED;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 0px 10px;
+  font-family: "Press Start 2P";
+  padding: 35px 20px 35px 20px; 
+}
+
+#portmoresbyimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;
+  height:400px;
+  text-align: center;
+  background-color: #280120;
+  margin: 10px 0px 10px 10px;
+}
+
+#portmoresbyimgbox img{
+    padding: 20px 15px 0px 15px;
+    width: 360px;
+    height: 370px;
+}
+
+#portmoresbytextbox {
+    background-color:#9414D1;
+    color: white;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#portmoresbybuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#450063;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#portmoresbybuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#portmoresbytravelbtn {
+  width:180px;
+  height: 90px;
+  background-color:#FD59CA;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#portmoresbymapbtn {
+  width:180px;
+  height: 90px;
+  background-color: #FD59CA;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#portmoresbyinvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#FD59CA;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#portmoresbycompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#FD59CA;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #portmoresbygrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #portmoresbyimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #portmoresbyimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #portmoresbyimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #portmoresbytextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #portmoresbybuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #portmoresbybuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #portmoresbybody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #portmoresbygrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #portmoresbytimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #portmoresbyimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #portmoresbyimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #portmoresbytextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #portmoresbybuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #portmoresbybuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #portmoresbybody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*MARRAKESH*/
+#marrakeshbody{
+  background-image: url('https://i.pinimg.com/originals/3f/e5/7b/3fe57be8a3bdd7ee447544a03996e0d1.gif');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#marrakeshgrid {
+  display: grid;
+  grid-template-columns: 400px 470px 350px;
+  grid-template-rows: auto auto auto;     
+  gap: 5px;
+  padding: 5px;
+  height:600px;
+}
+
+#marrakeshtimebox {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color: #2AC9F9;
+  color: white;
+  height: 100px;
+  text-align: center;
+  font-size:25px;
+  margin: 15px 0px 10px 10px;
+  font-family: "Press Start 2P";
+  padding: 15px 20px 10px 20px; 
+}
+
+#marrakeshimgbox {
+  grid-row-start:2;
+  grid-row-end:5;
+  grid-column-start:1;  
+  grid-column-end:2;  
+  height:420px;
+  text-align: center;
+  background-color: #6130a2;
+  margin: 10px 0px 10px 10px;
+}
+
+#marrakeshimgbox img{
+    padding: 20px 15px 0px 15px;
+    width: 360px;
+    height: 380px;
+}
+
+#marrakeshtextbox {
+    background-color:#FF5BFF;
+    color: white;
+    grid-column-start:2;
+    grid-column-end:4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height:400px;
+    font-size:25px;
+    text-align: justify;
+    font-family: "Bitcount Single";
+    font-weight: bolder;
+    margin: 10px 5px 0px 10px;
+    padding: 0px 30px 25px 40px;
+}
+
+#marrakeshbuttonsbox {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+  background-color:#56F1FF;
+  height:140px;
+  width:810px;
+  margin: 10px 10px 10px 10px;
+}
+
+#marrakeshbuttonsbox button:active{
+  color: white;
+  background-color: rgba(77, 71, 71, 0.902);
+}
+
+#marrakeshtravelbtn {
+  width:180px;
+  height: 90px;
+  background-color: #BF4BF8;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 30px;
+}
+
+#marrakeshmapbtn {
+  width:180px;
+  height: 90px;
+  background-color: #BF4BF8;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#marrakeshinvestigatebtn {
+  width:180px;
+  height: 90px;
+  background-color:#BF4BF8;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 7px 10px 0px;
+}
+
+#marrakeshcompbtn {
+  width:180px;
+  height: 90px;
+  background-color:#BF4BF8;
+  color: white;
+  font-family: "Press Start 2P";
+  margin: 23px 25px 10px 0px;
+}
+
+@media only screen and (max-width: 700px){
+  #marrakeshgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #marrakeshtimebox{
+    font-size: 20px;
+    width: 275px;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #marrakeshimgbox{
+    width: 315px;
+    height: 250px;
+    margin: 10px 10px 10px 10px;
+  }
+
+  #marrakeshimgbox img{
+    width: 270px;
+    height: 200px;
+  }
+
+  #marrakeshtextbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 6;
+    grid-row-end: 8;
+    font-size: 20px;
+    margin: 10px;
+    padding: 20px;
+    height: 780px;
+    width: 270px;
+  }
+
+  #marrakeshbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 8;
+    grid-row-end: 10;
+    width: 310px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+  }
+
+  #marrakeshbuttonsbox button{
+    width: 250px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #marrakeshbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #marrakeshgrid{
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  #marrakeshtimebox{
+    font-size: 30px;
+    width: 340px;
+    height: 180px;
+    padding: 20px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #marrakeshimgbox{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    width: 455px;
+    height: 220px;
+    margin: 10px 0px 10px 10px;
+  }
+
+  #marrakeshimgbox img{
+    width: 400px;
+    height: 170px;
+  }
+
+  #marrakeshtextbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    font-size: 30px;
+    margin: 10px;
+    padding: 50px;
+    height: 550px;
+    width: 800px;
+  }
+
+  #marrakeshbuttonsbox{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 10;
+    width: 880px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    margin: 5px;
+  }
+
+  #marrakeshbuttonsbox button{
+    width: 800px;
+    height: 70px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 25px;
+    display: block;
+    text-decoration: none;
+  }
+
+  #marrakeshbody ul{
+    font-size: 10px;
+    width: 100%;
+  }
+}
+
+/*input name*/
+input{
+  font-family: "Press Start 2P";
+  font-size: 33px;
+  text-align: center;
+  height: 60px;
+  width: 200px;
+  background-color: #e9abf4;
+  color: rgb(114, 14, 180);
+}
+
+/*END*/
+#endBody{
+    background-image: url('https://i.pinimg.com/originals/74/9c/db/749cdbc0854e2772df3f06817090ad08.gif');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.endcontainer{
+    font-family: "Press Start 2P";
+    font-size: 30px;
+    margin:130px 100px 100px 100px;
+    color: white;
+    background-color: #000000;
+}
+
+#endfakeBody{
+    background-image: url('https://i.pinimg.com/originals/15/8b/3b/158b3b13fb3fe51260698ddf4879af2b.gif');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#endbtn{
+  text-align: center;
+  justify-content: center;
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+
+#endbtn button{
+  color:rgb(254, 254, 255);
+  background-color: rgb(195, 0, 255);
+  font-family: "Press Start 2P";
+  font-size: 50px;
+}
+
+#endbtn button:hover{
+  color:rgb(255, 0, 0);
+  background-color: rgb(255, 255, 255);
+  font-size: 40px;
+  font-family: "Press Start 2P";
+}
+
+/*ACME*/
+#acmebody{
+    background-image: url('https://i.pinimg.com/originals/c8/b9/1e/c8b91edf503933a0502ee204175f0bba.gif');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.acmecontainer{
+    font-family: "Press Start 2P";
+    font-size: 30px;
+    margin:75px 100px 100px 100px;
+    color: white;
+    background-color: #000000;
+    text-align: justify;
+}
+
+@media only screen and (max-width: 700px){
+  .acmecontainer{
+    font-size: 20px;
+    justify-content: justify;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  .acmecontainer{
+    font-size: 40px;
+    justify-content: justify;
+  }
+}
+
+/*ABOUT US*/
+#aboutusbody{
+    background-image: url('https://i.pinimg.com/originals/ef/6f/24/ef6f24a8d3ff577a99c19c42026a7a24.gif');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+.aboutuscontainer{
+    font-family: "Press Start 2P";
+    font-size: 30px;
+    margin:75px 100px 100px 100px;
+    color: rgb(0, 0, 0);
+    background-color: black;
+    color: white;
+    text-align: justify;
+}
+
+@media only screen and (max-width: 700px){
+  .aboutuscontainer{
+    font-size: 20px;
+    justify-content: justify;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  .aboutuscontainer{
+    font-size: 40px;
+    justify-content: justify;
+  }
+}
+
+/*MAP BUTTONS*/
+.buttonslist{
+  text-align: center;
+  margin: 400px 1050px 20px 20px;
+}
+
+.buttonslist button{
+    font-family: "Press Start 2P";
+    font-size: 18px;
+    background-color: #d07dfa;
+}
+
+@media only screen and (max-width: 700px){
+  .buttonslist{
+    text-align: center;
+    margin: 400px 100px 0px 0px;
+    font-size: 10px;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  .buttonslist{
+    text-align: center;
+    margin: 1000px 500px 0px 0px;
+  }
+
+  .buttonslist button{
+    font-size: 30px;
+  }
+}
+
+/*MAP ONE*/
+#mapbodyone{
+  background-image: url('mapone.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/*MAP TWO*/
+#mapbodytwo{
+  background-image: url('maptwo.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/*MAP THREE*/
+#mapbodythree{
+  background-image: url('mapthreebg.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/*MAP FOUR*/
+#mapbodyfour{
+  background-image: url('mapfourbg.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+#lastbuttonslist{
+  text-align: center;
+  margin: 360px 1050px 20px 20px;
+}
+
+#lastbuttonslist button{
+    font-family: "Press Start 2P";
+    font-size: 18px;
+    background-color: #d07dfa;
+}
+
+/*TRAVEL ONE*/
+.travelbody{
+    background-image: url('https://i.pinimg.com/originals/79/98/2f/79982f861d571bed57fa8cafc33fea64.gif');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    justify-content: center;
+}
+
+.countrieslist{
+    font-family: "Press Start 2P";
+    margin:50px 100px 50px 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.countrieslist button{
+    font-family: "Press Start 2P";
+    font-size: 30px;
+    background-color: #000000;
+    color: white;
+    height: 200px;
+    width: 300px;
+    padding: 10px 10px 10px 10px;
+    margin:100px 50px 50px 50px;
+}
+
+.countrieslist:link{
+    background-color:#ffffff;
+    color: black;
+}
+
+.countrieslist:visited{
+    background-color:#33004e;
+    color: rgb(255, 255, 255);
+}
+
+#fourthtravelbody{
+    background-image: url('https://i.pinimg.com/originals/79/98/2f/79982f861d571bed57fa8cafc33fea64.gif');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    justify-content: center;
+}
+
+.fourthcountrieslist{
+    font-family: "Press Start 2P";
+    margin:50px 70px 50px 70px;
+    display: flex;
+}
+
+#fourthcountrieslist button{
+    font-family: "Press Start 2P";
+    font-size: 20px;
+    background-color: #000000;
+    color: white;
+    height: 200px;
+    width: 200px;
+    padding: 10px 10px 10px 10px;
+    margin: 100px 30px 50px 500px;
+}
+
+#fourthcountrieslist button:link{
+    background-color:#ffffff;
+    color: black;
+}
+
+#fourthcountrieslist button:visited{
+    background-color:#33004e;
+    color: rgb(255, 255, 255);
+}
+
+/*INVESTIGATE BODY PAGE*/
+.investigatebodypage{
+    background-image: url('https://i.pinimg.com/originals/2d/0c/98/2d0c981ad3c2a5e3142678a472212b80.gif');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    justify-content: center;
+}
+
+@media only screen and (max-width: 700px){
+  .investigatebodypage{
+    word-wrap: break-word;
+    display: flex;
+    direction: column;
+  }
+}
+
+#hksupermarket{
+    font-family: "Press Start 2P";
+    font-size: 30px;
+    background-color: #000000;
+    color: white;
+    height: 200px;
+    width: 350px;
+    padding: 10px 10px 10px 10px;
+    margin:100px 50px 50px 50px;
+}
+
+#paphosrestaurant{
+    font-family: "Press Start 2P";
+    font-size: 30px;
+    background-color: #000000;
+    color: white;
+    height: 200px;
+    width: 340px;
+    padding: 10px 8px 10px 13px;
+    margin:100px 50px 50px 50px;
+}
+
+ #nycrestaurant{
+    font-family: "Press Start 2P";
+    font-size: 30px;
+    background-color: #000000;
+    color: white;
+    height: 200px;
+    text-align: center;
+    width: 333px;
+    padding: 10px 8px 10px 13px;
+    margin:100px 50px 50px 50px;
+ }
+
+  #istanbulrestaurant{
+    font-family: "Press Start 2P";
+    font-size: 30px;
+    background-color: #000000;
+    color: white;
+    height: 200px;
+    text-align: center;
+    width: 333px;
+    padding: 10px 8px 10px 13px;
+    margin:100px 50px 50px 50px;
+ }
+
+   #supermarket{
+    font-family: "Press Start 2P";
+    font-size: 30px;
+    background-color: #000000;
+    color: white;
+    height: 200px;
+    text-align: center;
+    width: 350px;
+    padding: 10px 8px 10px 13px;
+    margin:100px 50px 50px 50px;
+ }
+
+/*INVESTIGATE*/
+.investigatebody{
+  background-image: url('https://i.pinimg.com/originals/33/cb/e3/33cbe3b0d0a47dcf6eb3c169783ebe66.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatecontainer{
+  margin: 40px 50px 40px 40px;
+  display: flex;
+}
+
+.investigatecontainer img{
+  height: 400px;
+  width: 400px;
+}
+
+.investigatetext{
+  font-family: "Press Start 2P";
+  background-color: black;
+  justify-content: center;
+  padding: 50px 20px 50px 20px;
+  color: white;
+  font-size: 30px;
+  margin: 140px 50px 40px 50px;
+}
+
+.investigatetextsmall{
+  font-family: "Press Start 2P";
+  background-color: black;
+  justify-content: center;
+  padding: 50px 20px 50px 20px;
+  color: white;
+  font-size: 30px;
+  height: 100px;
+  margin: 140px 50px 40px 50px;
+}
+
+.cairobankinvestigatetext{
+  font-family: "Press Start 2P";
+  background-color: black;
+  justify-content: center;
+  padding: 50px 20px 50px 20px;
+  color: white;
+  font-size: 30px;
+  margin: 120px 50px 40px 50px;
+}
+
+.cairobankinvestigatecontainer{
+  margin: 40px 50px 40px 40px;
+  display: flex;
+}
+
+.cairobankinvestigatecontainer img{
+  height: 400px;
+  width: 400px;
+  margin-top: 60px;
+}
+
+@media only screen and (max-width: 700px){
+  .investigatetext{
+    font-size: 100px;
+  }
+
+  .cairobankinvestigatecontainer img{
+    margin: 100px 100px 10px 0px;
+    width: 300px;
+    height: 300px;
+  }
+
+  .cairobankinvestigatetext{
+    font-size: 100px;
+  }
+
+  .investigatetextsmall{
+    font-size: 100px;
+  }
+
+  ul li{
+    font-size: 30px;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  .investigatetext{
+    font-size: 50px;
+  }
+
+  .cairobankinvestigatecontainer img{
+    margin-top: 100px;
+    width: 300px;
+    height: 300px;
+  }
+
+  .cairobankinvestigatetext{
+    font-size: 50px;
+  }
+
+  .investigatetextsmall{
+    font-size: 50px;
+  }
+
+  ul li{
+    font-size: 30px;
+  }
+}
+
+.investigatebodytwo{
+  background-image: url('https://i.pinimg.com/originals/7b/13/2c/7b132c4d1f7ebe261ca57c400faae2a4.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodythree{
+  background-image: url('https://i.pinimg.com/originals/64/d5/17/64d51720139c813946ca597033215585.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodyfour{
+  background-image: url('https://i.pinimg.com/originals/cd/59/95/cd5995506c30a7685b1e1aa97a897621.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodyfive{
+  background-image: url('https://i.pinimg.com/originals/2d/cc/a6/2dcca6629b767c4480e96baf9c2af4ee.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodysix{
+  background-image: url('https://i.pinimg.com/originals/f1/15/3a/f1153aed8caff1b58b9054c7ba27e082.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodyseven{
+  background-image: url('https://i.pinimg.com/originals/87/ba/2e/87ba2e881368ee5f815ec9f7f63c3e87.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodyeight{
+  background-image: url('https://i.pinimg.com/originals/17/b4/0f/17b40ffe37500ed2854684e1af7364e5.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodynine{
+  background-image: url('https://i.pinimg.com/originals/e7/2b/1d/e72b1d1a9a7ace8250629652a92e26ba.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodyten{
+  background-image: url('https://i.pinimg.com/originals/c2/c0/e0/c2c0e05401c7a78274a59c210ebeee96.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodyeleven{
+  background-image: url('https://i.pinimg.com/originals/3b/b2/66/3bb266071694d60102425255a4b41015.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodytwelve{
+  background-image: url('https://i.pinimg.com/originals/73/22/d6/7322d6de2daacacbb2548df86388bf06.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodythirteen{
+  background-image: url('https://i.pinimg.com/originals/73/22/d6/7322d6de2daacacbb2548df86388bf06.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodyfourteen{
+  background-image: url('https://i.pinimg.com/originals/ff/7d/eb/ff7deb7e7e4b8a42e7aff7c592e35b8b.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodyfifteen{
+  background-image: url('https://i.pinimg.com/originals/48/7d/57/487d57da9159c33c775bd63194f84311.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodysixteen{
+  background-image: url('https://i.pinimg.com/originals/b5/69/23/b569230f6fcd6166287e0a035ca23819.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodyseventeen{
+  background-image: url('https://i.pinimg.com/originals/1d/76/bf/1d76bf40a1177b286781c432ff197759.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodyeighteen{
+  background-image: url('https://i.pinimg.com/originals/26/45/47/2645475a9eef90f4a1fe67b76ae7d9fa.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.investigatebodynineteen{
+  background-image: url('https://i.pinimg.com/originals/57/77/a9/5777a9e43cfa17f053d216bf7d4c64ca.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/*FAKE COUNTRIES*/
+.fakecountriesinvestigatetext{
+  font-family: "Press Start 2P";
+  background-color: black;
+  justify-content: center;
+  padding: 60px 20px 10px 20px;
+  color: white;
+  font-size: 36px;
+  margin: 120px 50px 40px 50px;
+}
+
+.fakecountriesinvestigatecontainer{
+  margin: 40px 50px 40px 40px;
+  display: flex;
+}
+
+.fakecountriesinvestigatecontainer img{
+  height: 320px;
+  width: 350px;
+  margin-top: 60px;
+}
+
+/* computer */
+.button {
+  background-color:#c561f7;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  font-family: "Press Start 2P";
+}
+
+.button:hover{
+  background-color:#e6f761;
+  color: rgb(0, 0, 0);
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  font-family: "Press Start 2P";
+}
+
+.dropdown {
+  position: relative;
+  margin-top: 40px;
+}
+
+.dropdown-content {
+  display: none;
+  position: relative;
+  color:white;
+  background-color: #390061;
+  font-family: "Bitcount Single";
+  font-size: 20px;
+  font-weight: bolder;
+  min-width: 160px;
+  padding: 10px;
+}
+
+.dropdown-content p:hover{
+  background-color: #67b7f4;
+  color: #000000;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.header{
+  grid-column: 1/-1;
+  text-align: center;
+  font-family: "Press Start 2P";
+  background-color: rgb(252, 84, 104);
+  color:#000000;
+  font-size: 15px;
+  padding: 5px;
+  margin: 10px 10px 0px 10px;
+}
+
+.gridbuttons{
+  gap: 20px;          
+  margin: 50px 100px 50px 100px; 
+  justify-content: center; 
+  align-items: flex-start;
+  background-color:rgb(188, 118, 188);
+  border-radius: 5px;
+  width:600px;
+  height:700px;
+}
+
+.suspectlist{    
+  gap: 20px;           
+  background-color:#f783d2;
+  width:300px ;
+  height:400px;
+  margin: 25px 100px 50px 150px; 
+  border-color: #db44ab;
+  border-style: solid;
+  border-width:10px; 
+  font-family: "Bitcount Single"; 
+  font-weight: bold;
+  font-size: 40px;
+  text-align: center;
+  padding: 100px 50px 0px 50px;
+}
+
+.gridcomputer {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-image: url('https://i.pinimg.com/originals/70/7e/15/707e158601ac6e3e501034cebd6fd53d.gif');
+  background-position: center;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+  padding: 5px;
+  gap: 5px
+}
+
+#gridcomputer {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-image: url('https://i.pinimg.com/originals/70/7e/15/707e158601ac6e3e501034cebd6fd53d.gif');
+  background-position: center;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+  padding: 5px;
+  gap: 5px
+}
+
+#submitbtn {
+  background-color:#6e61f7;
+  color: white;
+  padding: 16px;
+  font-size: 20px;
+  border: none;
+  font-family: "Press Start 2P";
+}
+
+@media only screen and (max-width: 700px){
+  .suspectlist{
+    height: 900px;
+    margin: 30px 20px 30px 20px;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  .suspectlist{
+    height: 1000px;
+    margin: 30px 20px 30px 20px;
+  }
+
+  .dropdown-content{
+    font-size: 20px;
+  }
+
+  .button{
+    font-size: 25px;
+  }
+}
+
+/*CREDITS*/
+#creditsbody{
+  background-image: url('https://i.pinimg.com/originals/55/e7/f9/55e7f9dbb0090c2fb6c0fbd700a7aacc.gif');
+  background-position: center;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+
+#creditsheading{
+  font-family: "Press Start 2P";
+  background-color: black;
+  color: white;
+  text-align: center;
+  font-size: 30px;
+  padding: 10px 10px 10px 10px;
+  margin-top: 50px;
+}
+
+#creditstext{
+  background-color: black;
+  font-weight: bolder;
+  padding: 50px 30px 50px 30px;
+  margin: 0px 70px 10px 70px;
+  text-align: center;
+  color: white; 
+  font-family: "Bitcount Single";
+  font-size: 30px;
+}
+
+#creditstext a:link{
+  color: rgb(3, 90, 190); 
+  background-color: #aad6f8;
+  font-family: "Bitcount Single";
+  font-size: 20px;
+  text-align: center;
+}
+
+#creditstext a:visited{
+  color: rgb(218, 2, 2); 
+  background-color: #f8aaaa;
+  font-family: "Bitcount Single";
+  font-size: 20px;
+  text-align: center;
+}
+
+#us{
+  font-size: 30px;
+  color: white;
+  background-color: black;
+  font-family: "Bitcount Single";
+  text-align: center;
+  font-weight: bolder;
+  margin: 0px 70px 50px 70px;
+  padding: 50px 30px 50px 30px;
+}
+
+#us a{
+  font-size: 35px;
+  color: #e78bf9;
+}
+
+@media only screen and (max-width: 700px){
+  #creditsbody{
+    justify-content: center;
+    text-align: center;
+    word-wrap: break-word;
+  }
+
+  #creditsheading{
+    font-size: 20px;
+    text-align: center;
+  }
+
+  #us{
+    font-size: 30px;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  #creditsbody{
+    justify-content: center;
+    text-align: center;
+    word-wrap: break-word;
+    font-size: 30px;
+  }
+
+  #creditsheading{
+    font-size: 30px;
+    text-align: center;
+  }
+
+  #us{
+    font-size: 30px;
+  }
+}
+
+.gameoverpopupthingy{
+  display: none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+}
+
+.popupcontent{
+  background-color: white;
+  padding: 20px;
+  width: 250px;
+  margin: 200px auto;
+  text-align: center;
+  border: 2px solid black;
+}

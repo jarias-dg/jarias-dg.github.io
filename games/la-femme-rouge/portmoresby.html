@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="gamestyling.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Press Start 2P">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bitcount Single">
+    <title>Where in the World is La Femme Rouge?</title>
+</head>
+<body id="portmoresbybody">
+    <ul>
+        <li><a href="acme.html" target="_blank">ACME</a></li>
+        <li><a href="aboutus.html" target="_blank">About Us</a></li>
+        <li><a href="dossier.html" target="_blank">Dossiers</a></li>
+        <li><a href="credits.html" target="_blank">Credits</a></li>
+    </ul>
+
+    <div id="portmoresbygrid">
+        <div id="portmoresbytimebox">Port Moresby<br><br>WEDNESDAY,<span id="clock">1:45 AM</span></div>
+        <div id="portmoresbyimgbox"> 
+            <img src="portmoresby.png">   
+        </div>
+        <div id="portmoresbytextbox"> 
+            <br> 
+            Port Moresby, also referred to as Pom City or simply Moresby, is the capital and largest city of Papua New Guinea. It is one of the largest cities in the southwestern Pacific (along with Jayapura) outside of Australia and New Zealand. It is located on the shores of the Gulf of Papua, on the south-western coast of the Papuan Peninsula of the island of New Guinea. The city emerged as a trade centre in the second half of the 19th century. Due to its population and outsized influence, Port Moresby may be regarded as a primate city.
+        </div>
+        <div id="portmoresbybuttonsbox">
+            <a href="travelthree.html">
+                <button id="portmoresbytravelbtn" target="_blank">TRAVEL</button> 
+            </a>
+            <a href="mapthree.html">
+                <button id="portmoresbymapbtn">MAP</button>  
+            </a>
+            <a href="portmoresbyinvestigate.html">
+                <button id="portmoresbyinvestigatebtn">INVESTIGATE</button> 
+            </a> 
+            <a href="computer.html" target="_blank">
+                <button id="portmoresbycompbtn">COMPUTER</button>   
+            </a> 
+        </div>
+
+        <script>
+            let hours = 1;
+            let minutes = 45;
+            let seconds = 0;
+
+            function clockTimer(){
+                seconds = seconds +1;
+
+                if (seconds == 60) {
+                    seconds = 0, minutes = minutes+1;
+                }
+
+                if (minutes == 60) {
+                    minutes = 0, hours = hours+1;
+                }
+
+                if (hours == 24) 
+                {hours = 0;
+
+                }
+
+                let period = "AM"
+                if (hours >= 12) {
+                    period = "PM";
+                }
+
+                let displayHoursThing = hours;
+                if (hours == 0) {
+                    displayHoursThing = 12;
+                }
+
+                if (hours > 12) {
+                    displayHoursThing = hours-12;
+                }
+
+                let displayMinsThing = minutes;
+                if (minutes < 10) {
+                    displayMinsThing = "0" + minutes;
+                }
+
+                let displaySecsThing = seconds;
+                if (seconds < 10) {
+                    displaySecsThing = "0" + seconds;
+                }
+
+                document.getElementById("clock").textContent = displayHoursThing + ":" + displayMinsThing + ":" + displaySecsThing + " " + period;
+            }
+
+        setInterval(clockTimer, 1000);
+    </script>
+</body>
+</html> 
